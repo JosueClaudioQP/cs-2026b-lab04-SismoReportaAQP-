@@ -1,0 +1,3 @@
+mcp>=2
+-r requirements-lab08.txt
+-r requirements-lab09.txt

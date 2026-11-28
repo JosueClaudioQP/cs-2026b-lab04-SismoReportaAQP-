@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sismoreporta": {
+      "command": "python",
+      "args": ["agentes/mcp/servidor_mcp/sismo_mcp.py"]
+    }
+  }
+}

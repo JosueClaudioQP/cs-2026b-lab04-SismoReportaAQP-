@@ -19,3 +19,6 @@ plantuml.jar
 node_modules/
 entradas-lab09/
 respuesta-temporal.txt
+
+# Lab11: reportes de prueba creados por el servidor MCP (evidencia local)
+agentes/mcp/reportes_prueba/

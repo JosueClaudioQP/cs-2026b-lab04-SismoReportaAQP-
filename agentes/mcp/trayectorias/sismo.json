@@ -1,0 +1,8 @@
+[
+ {"pensamiento": "Antes de consultar, reviso la escala de daños del proyecto para interpretar los niveles.", "accion": "leer_recurso", "args": {"uri": "sismoreporta://escala-danios"}},
+ {"pensamiento": "Consulto los reportes de Cerro Colorado.", "accion": "reportes_por_zona", "args": {"zona": "Cerro Colorad"}},
+ {"pensamiento": "El servidor rechazó el nombre de la zona y listó los valores válidos. Corrijo y repito.", "accion": "reportes_por_zona", "args": {"zona": "Cerro Colorado"}},
+ {"pensamiento": "Ahora pido las 3 prioridades de atención.", "accion": "prioridades", "args": {"limite": 3}},
+ {"pensamiento": "Dos de las tres prioridades están en Cerro Colorado. Creo un reporte de prueba de seguimiento (requiere aprobación).", "accion": "crear_reporte_prueba", "args": {"zona": "Cerro Colorado", "nivel": "SEVERO", "descripcion": "Seguimiento de prueba: R-003 y R-004 (SEVERO) siguen sin atención en Cerro Colorado; verificar techo de aula y fachada inclinada."}},
+ {"pensamiento": "Tengo los datos y el reporte de prueba creado.", "final": "Prioridades de atención: 1) R-001 Cayma (SEVERO, VERIFICADO); 2) R-003 Cerro Colorado (SEVERO, VERIFICADO); 3) R-004 Cerro Colorado (SEVERO, RECIBIDO). Cerro Colorado tiene 3 reportes (2 SEVERO y 1 LEVE ya ATENDIDO) y concentra 2 de las 3 prioridades. Creé un reporte de prueba de seguimiento en reportes_prueba/ (no entra al flujo real)."}
+]

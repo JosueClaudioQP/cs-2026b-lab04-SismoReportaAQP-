@@ -17,10 +17,13 @@ jobs:
           cache-dependency-path: |
             requirements-lab08.txt
             requirements-lab09.txt
-      - run: pip install -r requirements-lab08.txt -r requirements-lab09.txt
+            requirements-lab11.txt
+      - run: pip install -r requirements-lab08.txt -r requirements-lab09.txt -r requirements-lab11.txt
       - run: lint-imports --no-cache
       - run: python -m pytest -v
       - run: python tools/medir_lab08.py
+      - name: Auditar servidor MCP propio (Lab 11)
+        run: python agentes/mcp/cliente/auditar.py agentes/mcp/servidor_mcp/sismo_mcp.py
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

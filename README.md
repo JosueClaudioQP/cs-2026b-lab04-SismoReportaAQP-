@@ -62,3 +62,39 @@ Los entregables se subieron directamente a main por solicitud del usuario. La re
 ## Prompt engineering (Lab 09)
 
 Guía, estado y reproducción: [README-Lab09.md](README-Lab09.md).
+
+## Servidor MCP (Lab 11)
+
+El proyecto se publica **una sola vez** como servidor MCP (`agentes/mcp/servidor_mcp/sismo_mcp.py`, SDK `mcp>=2`, stdio, protocolo 2026-07-28) para que cualquier host (VS Code + Copilot, Claude Code, Gemini CLI o el agente del Lab 10) lo use. Datos ficticios. Decisión: [ADR-011](docs/architecture/adr/011-servidor-mcp.md).
+
+| Primitiva | Elemento | ¿Escribe? |
+|---|---|---|
+| Herramienta | `reportes_por_zona(zona, estado)` | No |
+| Herramienta | `prioridades(limite)` | No |
+| Herramienta | `crear_reporte_prueba(descripcion, zona, nivel)` | Solo crea `reportes_prueba/REP-NN.json` |
+| Recursos | `sismoreporta://escala-danios`, `.../reportes/estados`, `.../adr/{numero}`, `.../agents-md` | No |
+| Prompts | `resumen_indeci(zona)`, `revisar_cambio(diff)` | No |
+
+Diseño: [catálogo](agentes/mcp/diseno/catalogo-mcp.md) · [protocolo y costo de contexto](agentes/mcp/protocolo.md) · [seguridad](agentes/mcp/seguridad.md) · [bitácora IA](agentes/mcp/bitacora-ia.md) · [uso en host](agentes/mcp/uso-en-host.md) · [Inspector](agentes/mcp/pruebas/inspector.md).
+
+### Reproducir
+```powershell
+pip install -r requirements-lab11.txt
+$env:PYTHONPATH="src;."
+python -m pytest -q                                   # suite completa; las del Lab 11 están en agentes/mcp/pruebas
+python agentes/mcp/cliente/explorar.py                # host mínimo: descubre y prueba el servidor
+python agentes/mcp/sismo_agente.py --aprobar          # agente del Lab 10 vía MCP, con aprobación humana
+python agentes/mcp/cliente/traza_mcp.py               # diagrama de secuencia y métricas
+python agentes/mcp/cliente/auditar.py agentes/mcp/servidor_mcp/sismo_mcp.py
+```
+
+### Conectarlo a un host
+- **VS Code + Copilot (modo agente):** [.vscode/mcp.json](.vscode/mcp.json).
+- **Claude Code:** [.mcp.json](.mcp.json), o `claude mcp add sismoreporta -- python agentes/mcp/servidor_mcp/sismo_mcp.py`.
+- **MCP Inspector:** `npx @modelcontextprotocol/inspector python agentes/mcp/servidor_mcp/sismo_mcp.py`.
+
+### Diagrama de secuencia (tráfico JSON-RPC real)
+![Secuencia MCP](agentes/mcp/trazas/mcp_trafico.png)
+
+### Estado de entrega del Lab 11
+Hecho y verificado en el entorno de preparación: servidor, 23 pruebas, auditor con 2 reglas nuevas, agente vía MCP, traza y métricas, ADR-011. **Pendiente de los integrantes**: capturas de MCP Inspector, las 5 consultas en un host real, la aprobación humana de E4, la revisión de ADR-011, la etiqueta `v1.1-mcp` y el envío al Aula Virtual.
