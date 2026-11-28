@@ -15,3 +15,7 @@ plantuml.jar
 
 # PDFs generados al recompilar el informe Typst
 /informe-typst/lab-08/*.pdf
+
+node_modules/
+entradas-lab09/
+respuesta-temporal.txt

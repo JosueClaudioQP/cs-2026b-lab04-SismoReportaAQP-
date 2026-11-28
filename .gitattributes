@@ -1,0 +1,16 @@
+# Conserva los bytes de las grabaciones y sus hashes entre Windows y CI.
+prompts/** -text
+
+# Mantener los hashes del manifiesto en clones Windows y Linux.
+.gitattributes text eol=lf
+.github/workflows/prompts.yml text eol=lf
+LEEME_LAB09.md text eol=lf
+README-Lab09.md text eol=lf
+MANIFIESTO_LAB09.json text eol=lf
+package*.json text eol=lf
+requirements-lab09.txt text eol=lf
+docs/lab09/*.md text eol=lf
+src/reportes/generador_prompts_lab09.py text eol=lf
+tests/test_lab09_prompts.py text eol=lf
+tools/*lab09.py text eol=lf
+resultados/lab09/** -text

@@ -57,3 +57,8 @@ Fuente editable: [informe-typst/lab-08/main.typ](informe-typst/lab-08/main.typ).
 - [Informe PDF](Informe_Lab08_SismoReporta_AQP.pdf) y [fuente Typst](informe-typst/lab-08/main.typ).
 
 Los entregables se subieron directamente a main por solicitud del usuario. La revisión cruzada, los PR individuales, la revisión de los ADR, la etiqueta y el envío al Aula Virtual siguen pendientes; no se presentan como actividades completadas.
+
+
+## Prompt engineering (Lab 09)
+
+Guía, estado y reproducción: [README-Lab09.md](README-Lab09.md).

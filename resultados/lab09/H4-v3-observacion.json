@@ -1,0 +1,27 @@
+{
+  "id": "H4",
+  "tarea": "criterios",
+  "version": "v3",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "guardado_sin_conexion": true,
+    "sincronizacion_conservando_datos": true,
+    "interrupcion_sin_perdida": true,
+    "prevencion_duplicados_reconexiones": true,
+    "numero_escenarios": 4,
+    "notas": [
+      "La consulta sin conexión se añade como comportamiento observable; confirmar su alcance en requisitos.",
+      "No se repite literalmente el caso de confirmación perdida de v2: se usa reconexión sucesiva. Se conserva la aprobación automatizada sin afirmar cobertura semántica idéntica."
+    ]
+  },
+  "comparacion_v2": "H4/v2 y H4/v3 aprueban las cuatro aserciones. v3 formula los resultados sin detalles de servidor o almacenamiento concreto.",
+  "recuperacion_transporte": "Se revirtieron escapes introducidos al copiar, confirmado por el usuario; la copia recibida se conserva aparte y no se cambió el contenido de los criterios.",
+  "limitacion_contexto": "Independencia de contexto, uso efectivo del prompt completo y modelo exacto no verificados.",
+  "avance": "A/v3: H1, H2, H3, H4 y H7 recibidos y aprobados; faltan H5, H6 y H8, sin tasa global."
+}

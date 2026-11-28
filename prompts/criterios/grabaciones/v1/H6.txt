@@ -1,0 +1,18 @@
+**H6 — Criterios de aceptación**
+
+1. **Clasificación válida**\
+   **Dado** que el operador selecciona un reporte existente,\
+   **cuando** asigna la clasificación LEVE, MODERADO o SEVERO y guarda,\
+   **entonces** el sistema registra la clasificación seleccionada y confirma la actualización.
+2. **Clasificación fuera de las opciones permitidas**\
+   **Dado** que el operador intenta clasificar un reporte,\
+   **cuando** envía un valor distinto de LEVE, MODERADO o SEVERO,\
+   **entonces** el sistema rechaza la operación, conserva el estado anterior del reporte e indica «La clasificación debe ser LEVE, MODERADO o SEVERO».
+3. **Clasificación vacía**\
+   **Dado** que el operador intenta clasificar un reporte,\
+   **cuando** envía la clasificación vacía,\
+   **entonces** el sistema impide guardar el cambio e indica que debe seleccionar una clasificación válida.
+4. **Consulta de la clasificación guardada**\
+   **Dado** que el operador ha clasificado un reporte correctamente,\
+   **cuando** vuelve a consultar ese reporte,\
+   **entonces** el sistema muestra la clasificación guardada.

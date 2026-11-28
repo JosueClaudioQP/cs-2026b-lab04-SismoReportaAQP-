@@ -1,0 +1,9 @@
+{
+  "modelo": "ChatGPT; versión no indicada por el usuario",
+  "fecha_utc": "2026-11-28T13:33:38.730163+00:00",
+  "fecha_ejecucion": null,
+  "fuente": "Respuesta copiada por el usuario; conservada como se recibió. No se verificó independencia de contexto ni uso efectivo del prompt completo.",
+  "prompt_sha256": "bdb230f2e1c6b8de88bd7952558f53bdad5bd79172db3ff90a0453f07d94ea85",
+  "respuesta_sha256": "054530efe4a81b5460d4a95c5ad6b3be2df4c00495ec8e45bec40d097ce4f709",
+  "nota": "La fecha indica registro. El prompt guardado es la plantilla completa suministrada, no una captura verificada de la sesión externa."
+}

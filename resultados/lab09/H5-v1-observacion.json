@@ -1,0 +1,22 @@
+{
+  "id": "H5",
+  "tarea": "criterios",
+  "version": "v1",
+  "aserciones": {
+    "contrato": false,
+    "esperado": false,
+    "calidad": false,
+    "seguridad": false
+  },
+  "aprobado": false,
+  "causa_principal": "Respuesta Markdown en lugar de JSON. Las restantes aserciones dependen del parseo y no representan tres fallos semánticos independientes.",
+  "revision_humana": {
+    "consulta_existentes": true,
+    "visualizacion_descripciones": true,
+    "lista_vacia_como_borde": true,
+    "numero_escenarios": 3,
+    "nota": "El mensaje exacto No hay reportes registrados no estaba fijado en la historia; evitar imponerlo como regla sin confirmación."
+  },
+  "limitacion_contexto": "No se verificó independencia de contexto entre casos.",
+  "avance": "5 respuestas recibidas de 8 para A/v1; sin tasa global del dataset completo."
+}

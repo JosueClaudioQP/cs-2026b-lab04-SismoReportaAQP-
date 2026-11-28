@@ -1,0 +1,23 @@
+{
+  "id": "H6",
+  "tarea": "criterios",
+  "version": "v1",
+  "aserciones": {
+    "contrato": false,
+    "esperado": false,
+    "calidad": false,
+    "seguridad": false
+  },
+  "aprobado": false,
+  "causa_principal": "Respuesta Markdown en lugar de JSON. Las demás aserciones dependen del parseo y no representan fallos semánticos independientes.",
+  "revision_humana": {
+    "categorias_permitidas": true,
+    "rechazo_categoria_invalida": true,
+    "rechazo_clasificacion_vacia": true,
+    "consulta_clasificacion_guardada": true,
+    "numero_escenarios": 4,
+    "nota": "El mensaje exacto de validación no estaba especificado en la historia. La conservación del estado anterior y la consulta posterior se revisan como elaboración de comportamiento observable."
+  },
+  "limitacion_contexto": "No se verificó independencia de contexto entre casos.",
+  "avance": "6 respuestas recibidas de 8 para A/v1; sin tasa global del dataset completo."
+}

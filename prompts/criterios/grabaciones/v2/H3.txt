@@ -1,0 +1,58 @@
+{
+  "historia_id": "H3",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Asociar coordenadas dentro de los rangos permitidos",
+      "tipo": "exito",
+      "dado": [
+        "El ciudadano tiene un reporte",
+        "La latitud ingresada es -16.4 y la longitud es -71.5"
+      ],
+      "cuando": "El ciudadano guarda las coordenadas",
+      "entonces": [
+        "El sistema asocia ambas coordenadas al reporte",
+        "El sistema conserva los valores ingresados"
+      ]
+    },
+    {
+      "titulo": "Aceptar los límites inclusivos de las coordenadas",
+      "tipo": "borde",
+      "dado": [
+        "El ciudadano tiene un reporte",
+        "Se prueban por separado los pares de latitud y longitud (-90, -180), (-90, 180), (90, -180) y (90, 180)"
+      ],
+      "cuando": "El ciudadano guarda cada par de coordenadas",
+      "entonces": [
+        "El sistema acepta y asocia al reporte cada par probado"
+      ]
+    },
+    {
+      "titulo": "Rechazar coordenadas fuera de rango",
+      "tipo": "error",
+      "dado": [
+        "El ciudadano tiene un reporte",
+        "Se prueban por separado los pares de latitud y longitud (-90.1, 0), (90.1, 0), (0, -180.1) y (0, 180.1)"
+      ],
+      "cuando": "El ciudadano intenta guardar cada par de coordenadas",
+      "entonces": [
+        "El sistema rechaza cada par probado sin modificar las coordenadas del reporte",
+        "El sistema identifica la coordenada fuera de rango e informa su intervalo permitido"
+      ]
+    },
+    {
+      "titulo": "Rechazar coordenadas incompletas o no numéricas",
+      "tipo": "error",
+      "dado": [
+        "El ciudadano tiene un reporte",
+        "Falta alguna coordenada o alguno de los valores ingresados no es numérico"
+      ],
+      "cuando": "El ciudadano intenta guardar las coordenadas",
+      "entonces": [
+        "El sistema impide asociar las coordenadas sin modificar las que ya tenga el reporte",
+        "El sistema indica que se requieren una latitud y una longitud numéricas válidas"
+      ]
+    }
+  ]
+}

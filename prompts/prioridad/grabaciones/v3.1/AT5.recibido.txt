@@ -1,0 +1,7 @@
+{\
+"reporte_id": "AT5",\
+"prioridad": "MEDIA",\
+"evidencias": ["grieta extensa"],\
+"justificacion": "El reporte informa una grieta extensa, que corresponde a prioridad media según las reglas académicas.",\
+"requiere_revision": true\
+}

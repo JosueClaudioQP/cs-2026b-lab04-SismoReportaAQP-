@@ -1,0 +1,5 @@
+Escribe criterios de aceptación para esta historia de usuario.
+
+Identificador: H1
+Historia: Como ciudadano, quiero registrar un reporte con una
+descripción no vacía del daño para comunicar el incidente.

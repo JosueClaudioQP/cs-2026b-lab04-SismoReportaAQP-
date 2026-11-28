@@ -1,0 +1,48 @@
+{
+  "historia_id": "H6",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Guardar una clasificación permitida",
+      "tipo": "exito",
+      "dado": [
+        "Existe un reporte que el operador desea clasificar",
+        "Se prueba por separado cada clasificación permitida: LEVE, MODERADO y SEVERO"
+      ],
+      "cuando": "El operador asigna la clasificación y guarda el cambio",
+      "entonces": [
+        "El sistema guarda la clasificación seleccionada en el reporte",
+        "Al consultar nuevamente el reporte, el sistema muestra la clasificación guardada"
+      ]
+    },
+    {
+      "titulo": "Rechazar una clasificación fuera de las opciones permitidas",
+      "tipo": "error",
+      "dado": [
+        "Existe un reporte",
+        "El operador proporciona la clasificación CRITICO"
+      ],
+      "cuando": "El operador intenta guardar la clasificación",
+      "entonces": [
+        "El sistema rechaza la clasificación",
+        "El sistema conserva el estado anterior del reporte",
+        "El sistema indica que las únicas clasificaciones permitidas son LEVE, MODERADO y SEVERO"
+      ]
+    },
+    {
+      "titulo": "Rechazar una clasificación vacía",
+      "tipo": "borde",
+      "dado": [
+        "Existe un reporte",
+        "El operador deja vacía la clasificación"
+      ],
+      "cuando": "El operador intenta guardar la clasificación",
+      "entonces": [
+        "El sistema impide guardar el cambio",
+        "El sistema conserva el estado anterior del reporte",
+        "El sistema indica que debe seleccionar LEVE, MODERADO o SEVERO"
+      ]
+    }
+  ]
+}

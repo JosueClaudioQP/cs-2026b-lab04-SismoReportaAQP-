@@ -1,0 +1,7 @@
+{
+"reporte_id": "AT4",
+"prioridad": "ALTA",
+"evidencias": ["colapso parcial"],
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",
+"requiere_revision": true
+}

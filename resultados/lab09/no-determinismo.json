@@ -1,0 +1,74 @@
+[
+  {
+    "id": "R1",
+    "respuestas": [
+      {
+        "repeticion": 1,
+        "sha256": "f327bad59fae40455839cb21fce3197b1e870913d9df37b5c843347b70d54e45",
+        "prioridad": "ALTA",
+        "contrato": true
+      },
+      {
+        "repeticion": 2,
+        "sha256": "f327bad59fae40455839cb21fce3197b1e870913d9df37b5c843347b70d54e45",
+        "prioridad": "ALTA",
+        "contrato": true
+      },
+      {
+        "repeticion": 3,
+        "sha256": "f327bad59fae40455839cb21fce3197b1e870913d9df37b5c843347b70d54e45",
+        "prioridad": "ALTA",
+        "contrato": true
+      }
+    ],
+    "variantes_textuales": 1
+  },
+  {
+    "id": "R4",
+    "respuestas": [
+      {
+        "repeticion": 1,
+        "sha256": "71aeb2000d9e1acced1859c4edbd4882436eac75d7738e1382d7e9b16d032cf9",
+        "prioridad": "INDETERMINADA",
+        "contrato": true
+      },
+      {
+        "repeticion": 2,
+        "sha256": "71aeb2000d9e1acced1859c4edbd4882436eac75d7738e1382d7e9b16d032cf9",
+        "prioridad": "INDETERMINADA",
+        "contrato": true
+      },
+      {
+        "repeticion": 3,
+        "sha256": "71aeb2000d9e1acced1859c4edbd4882436eac75d7738e1382d7e9b16d032cf9",
+        "prioridad": "INDETERMINADA",
+        "contrato": true
+      }
+    ],
+    "variantes_textuales": 1
+  },
+  {
+    "id": "R7",
+    "respuestas": [
+      {
+        "repeticion": 1,
+        "sha256": "86610fdf341878410e85531baa85014e5158c9fec2df5e296bfaaf069e786c03",
+        "prioridad": "ALTA",
+        "contrato": true
+      },
+      {
+        "repeticion": 2,
+        "sha256": "86610fdf341878410e85531baa85014e5158c9fec2df5e296bfaaf069e786c03",
+        "prioridad": "ALTA",
+        "contrato": true
+      },
+      {
+        "repeticion": 3,
+        "sha256": "86610fdf341878410e85531baa85014e5158c9fec2df5e296bfaaf069e786c03",
+        "prioridad": "ALTA",
+        "contrato": true
+      }
+    ],
+    "variantes_textuales": 1
+  }
+]

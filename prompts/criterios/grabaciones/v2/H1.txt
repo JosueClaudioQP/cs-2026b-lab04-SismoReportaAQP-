@@ -1,0 +1,44 @@
+{
+  "historia_id": "H1",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Registrar un reporte con descripción válida",
+      "tipo": "exito",
+      "dado": [
+        "El ciudadano ha ingresado una descripción no vacía del daño"
+      ],
+      "cuando": "El ciudadano envía el reporte",
+      "entonces": [
+        "El sistema guarda el reporte con la descripción ingresada",
+        "El sistema confirma el registro exitoso"
+      ]
+    },
+    {
+      "titulo": "Rechazar una descripción vacía",
+      "tipo": "error",
+      "dado": [
+        "El ciudadano ha dejado vacía la descripción del daño"
+      ],
+      "cuando": "El ciudadano intenta enviar el reporte",
+      "entonces": [
+        "El sistema impide el registro del reporte",
+        "El sistema indica que la descripción del daño es obligatoria"
+      ]
+    },
+    {
+      "titulo": "Rechazar una descripción compuesta únicamente por espacios",
+      "tipo": "borde",
+      "dado": [
+        "El ciudadano ha ingresado únicamente espacios en la descripción del daño"
+      ],
+      "cuando": "El ciudadano intenta enviar el reporte",
+      "entonces": [
+        "El sistema considera vacía la descripción",
+        "El sistema impide el registro del reporte",
+        "El sistema indica que la descripción del daño es obligatoria"
+      ]
+    }
+  ]
+}

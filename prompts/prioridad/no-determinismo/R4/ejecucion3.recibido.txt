@@ -1,0 +1,7 @@
+{\
+"reporte_id": "R4",\
+"prioridad": "INDETERMINADA",\
+"evidencias": [],\
+"justificacion": "El texto menciona un problema en una casa, pero no describe daños específicos. La información es insuficiente para determinar una prioridad según las reglas académicas.",\
+"requiere_revision": true\
+}

@@ -1,0 +1,4 @@
+Escribe criterios de aceptación para esta historia de usuario.
+
+Identificador: H6
+Historia: Como operador, quiero clasificar un reporte como LEVE, MODERADO o SEVERO para organizar su revisión. No deben aceptarse clasificaciones fuera de esas opciones.

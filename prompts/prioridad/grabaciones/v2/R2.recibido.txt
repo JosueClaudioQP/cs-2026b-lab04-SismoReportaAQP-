@@ -1,0 +1,7 @@
+{\
+"reporte_id": "R2",\
+"prioridad": "MEDIA",\
+"evidencias": ["grieta extensa"],\
+"justificacion": "El reporte informa una grieta extensa, que corresponde a prioridad MEDIA según las reglas del experimento.",\
+"requiere_revision": true\
+}

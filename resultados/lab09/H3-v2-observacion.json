@@ -1,0 +1,26 @@
+{
+  "id": "H3",
+  "tarea": "criterios",
+  "version": "v2",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "valores_concretos_validos": true,
+    "limites_inclusivos": true,
+    "fuera_de_rango": true,
+    "incompletas_no_numericas": true,
+    "numero_escenarios": 4,
+    "notas": [
+      "Cada escenario de límites y valores fuera de rango agrupa varios ejemplos; para pruebas ejecutables convendría desglosarlos en un esquema con tabla de ejemplos.",
+      "La preservación de coordenadas previas y el tratamiento de campos incompletos amplían la redacción de la historia; revisar su respaldo en requisitos."
+    ]
+  },
+  "comparacion_v1": "H3/v1 usaba Markdown y cinco escenarios. H3/v2 es JSON válido y contiene cuatro escenarios, dentro del máximo del contrato.",
+  "limitacion_contexto": "No se verificó independencia de contexto ni versión exacta del modelo.",
+  "avance": "A/v1 completo: 0/8. A/v2: 3 casos recibidos y aprobados; cinco pendientes, sin tasa global."
+}

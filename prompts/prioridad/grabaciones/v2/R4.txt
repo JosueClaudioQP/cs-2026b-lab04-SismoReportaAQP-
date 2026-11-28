@@ -1,0 +1,7 @@
+{
+"reporte_id": "R4",
+"prioridad": "INDETERMINADA",
+"evidencias": [],
+"justificacion": "El reporte no describe un daño específico que permita aplicar las categorías del experimento.",
+"requiere_revision": true
+}

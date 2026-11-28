@@ -1,0 +1,5 @@
+VERSION: v1
+
+Clasifica la prioridad de este reporte ciudadano.
+Identificador: {{id}}
+Reporte: {{entrada}}

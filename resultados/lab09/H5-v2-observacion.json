@@ -1,0 +1,21 @@
+{
+  "id": "H5",
+  "tarea": "criterios",
+  "version": "v2",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "consulta_y_descripciones": true,
+    "lista_vacia_como_borde": true,
+    "numero_escenarios": 2,
+    "sin_mensaje_literal_impuesto": true
+  },
+  "comparacion_v1": "H5/v1 usaba Markdown y un mensaje literal. H5/v2 cumple JSON y cubre éxito y borde sin imponer un texto exacto.",
+  "limitacion_contexto": "No se verificó independencia de contexto ni versión exacta del modelo.",
+  "avance": "A/v1 completo: 0/8. A/v2: 5 casos recibidos y aprobados; tres pendientes, sin tasa global."
+}

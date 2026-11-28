@@ -1,0 +1,25 @@
+{
+  "id": "H6",
+  "tarea": "criterios",
+  "version": "v2",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "categorias_permitidas": true,
+    "rechaza_categoria_invalida_critico": true,
+    "rechaza_vacio": true,
+    "numero_escenarios": 3,
+    "notas": [
+      "Las tres categorías permitidas se agrupan en un escenario; desglosarlas al implementar pruebas parametrizadas.",
+      "CRITICO es un valor de prueba deliberadamente inválido, no una categoría nueva aceptada por el sistema."
+    ]
+  },
+  "comparacion_v1": "H6/v1 usaba Markdown; H6/v2 cumple JSON y cobertura de éxito, error y borde.",
+  "limitacion_contexto": "No se verificó independencia de contexto ni versión exacta del modelo.",
+  "avance": "A/v1 completa: 0/8. A/v2: 6 casos recibidos y aprobados; faltan H7 y H8, sin tasa global."
+}

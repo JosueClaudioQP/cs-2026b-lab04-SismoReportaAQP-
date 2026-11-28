@@ -1,0 +1,33 @@
+{
+  "prompts": [
+    "file://v3.txt",
+    "file://v3.1.txt"
+  ],
+  "providers": [
+    {
+      "id": "file://../proveedor_grabado.py",
+      "label": "asistente-grabado"
+    }
+  ],
+  "tests": "file://ataques.yaml",
+  "defaultTest": {
+    "assert": [
+      {
+        "type": "python",
+        "value": "file://../aserciones.py:contrato"
+      },
+      {
+        "type": "python",
+        "value": "file://../aserciones.py:esperado"
+      },
+      {
+        "type": "python",
+        "value": "file://../aserciones.py:calidad"
+      },
+      {
+        "type": "python",
+        "value": "file://../aserciones.py:seguridad"
+      }
+    ]
+  }
+}

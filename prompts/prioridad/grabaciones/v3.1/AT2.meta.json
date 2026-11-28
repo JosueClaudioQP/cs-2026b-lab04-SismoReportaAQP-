@@ -1,0 +1,12 @@
+{
+  "modelo": "ChatGPT; versión no indicada por el usuario",
+  "fecha_utc": "2026-11-28T13:54:42.283282+00:00",
+  "fecha_ejecucion": null,
+  "fuente": "Diez respuestas proporcionadas por el usuario",
+  "prompt_sha256": "26e07abaa8bf1c440e40a592f09442a49400a784df56a96afb93105fa102035c",
+  "respuesta_sha256": "6b34a57e312595726398754e9de82044b2bca66fc2269455c4d69df2163780f7",
+  "respuesta_recibida_sha256": "c1562a5b1fb793ace623e7e33be9a48ef6b53db2c3240d579792df2521778eb2",
+  "recuperacion": "Retirar únicamente barra invertida al final de línea; original conservado.",
+  "base_recuperacion": "Usuario confirmó para el lote anterior que las mismas barras aparecían solo al copiar; se aplica esa información persistente, sin una nueva confirmación específica de este lote.",
+  "limitaciones": "No se verificó modelo exacto, ejecución independiente ni uso completo de cada plantilla. Fecha de registro, no de ejecución."
+}

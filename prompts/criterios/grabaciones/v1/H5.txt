@@ -1,0 +1,14 @@
+**H5 — Criterios de aceptación**
+
+1. **Consulta de reportes existentes**\
+   **Dado** que existen reportes registrados,\
+   **cuando** el operador consulta la lista de reportes,\
+   **entonces** el sistema muestra los reportes disponibles.
+2. **Visualización de descripciones**\
+   **Dado** que existen reportes registrados con sus descripciones,\
+   **cuando** el operador consulta los reportes,\
+   **entonces** puede visualizar la descripción correspondiente a cada reporte.
+3. **Lista vacía**\
+   **Dado** que no existen reportes registrados,\
+   **cuando** el operador consulta la lista de reportes,\
+   **entonces** el sistema muestra la lista vacía y el mensaje «No hay reportes registrados».

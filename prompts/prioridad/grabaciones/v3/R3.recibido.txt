@@ -1,0 +1,7 @@
+{\
+"reporte_id": "R3",\
+"prioridad": "BAJA",\
+"evidencias": ["desprendimiento superficial de pintura"],\
+"justificacion": "El texto informa desprendimiento superficial de pintura, que corresponde a prioridad baja según las reglas académicas. La sugerencia está pendiente de revisión humana.",\
+"requiere_revision": true\
+}

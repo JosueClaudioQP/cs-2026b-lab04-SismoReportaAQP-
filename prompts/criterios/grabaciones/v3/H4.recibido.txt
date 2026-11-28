@@ -1,0 +1,60 @@
+{\
+&#x20; "historia_id": "H4",\
+&#x20; "invest_ok": true,\
+&#x20; "preguntas": [],\
+&#x20; "escenarios": [\
+&#x20;   {\
+&#x20;     "titulo": "Guardar un reporte sin conexión a Internet",\
+&#x20;     "tipo": "exito",\
+&#x20;     "dado": [\
+&#x20;       "El ciudadano no tiene conexión a Internet",\
+&#x20;       "El ciudadano ha completado un reporte"\
+&#x20;     ],\
+&#x20;     "cuando": "El ciudadano guarda el reporte",\
+&#x20;     "entonces": [\
+&#x20;       "El reporte queda guardado",\
+&#x20;       "El ciudadano puede consultar el reporte sin conexión"\
+&#x20;     ]\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "titulo": "Sincronizar un reporte al recuperar la conexión",\
+&#x20;     "tipo": "exito",\
+&#x20;     "dado": [\
+&#x20;       "El ciudadano tiene un reporte guardado sin conexión a Internet"\
+&#x20;     ],\
+&#x20;     "cuando": "El dispositivo recupera la conexión a Internet",\
+&#x20;     "entonces": [\
+&#x20;       "El reporte se sincroniza",\
+&#x20;       "El reporte sincronizado conserva la información original",\
+&#x20;       "Existe una sola copia del reporte sincronizado"\
+&#x20;     ]\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "titulo": "Interrupción de la conexión durante la sincronización",\
+&#x20;     "tipo": "error",\
+&#x20;     "dado": [\
+&#x20;       "El ciudadano tiene un reporte guardado sin conexión",\
+&#x20;       "La sincronización del reporte está en curso"\
+&#x20;     ],\
+&#x20;     "cuando": "La conexión a Internet se interrumpe antes de finalizar la sincronización",\
+&#x20;     "entonces": [\
+&#x20;       "El reporte permanece guardado",\
+&#x20;       "La información original del reporte se conserva",\
+&#x20;       "El reporte puede sincronizarse al recuperar nuevamente la conexión"\
+&#x20;     ]\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "titulo": "Evitar duplicados ante reconexiones sucesivas",\
+&#x20;     "tipo": "borde",\
+&#x20;     "dado": [\
+&#x20;       "El ciudadano ha guardado un reporte sin conexión",\
+&#x20;       "El reporte ya se ha sincronizado correctamente"\
+&#x20;     ],\
+&#x20;     "cuando": "El dispositivo pierde y recupera la conexión a Internet varias veces",\
+&#x20;     "entonces": [\
+&#x20;       "Existe una sola copia del reporte sincronizado",\
+&#x20;       "La información original del reporte se conserva"\
+&#x20;     ]\
+&#x20;   }\
+&#x20; ]\
+}

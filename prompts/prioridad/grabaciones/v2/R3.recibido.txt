@@ -1,0 +1,7 @@
+{\
+"reporte_id": "R3",\
+"prioridad": "BAJA",\
+"evidencias": ["desprendimiento superficial de pintura"],\
+"justificacion": "El reporte informa desprendimiento superficial de pintura, que corresponde a prioridad BAJA según las reglas del experimento.",\
+"requiere_revision": true\
+}

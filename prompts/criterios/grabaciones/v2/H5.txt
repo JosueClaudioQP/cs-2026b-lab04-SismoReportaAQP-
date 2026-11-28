@@ -1,0 +1,31 @@
+{
+  "historia_id": "H5",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Consultar reportes existentes y sus descripciones",
+      "tipo": "exito",
+      "dado": [
+        "Existen reportes registrados con sus respectivas descripciones"
+      ],
+      "cuando": "El operador consulta la lista de reportes",
+      "entonces": [
+        "El sistema muestra los reportes registrados",
+        "El operador puede visualizar la descripción correspondiente a cada reporte"
+      ]
+    },
+    {
+      "titulo": "Consultar una lista sin reportes",
+      "tipo": "borde",
+      "dado": [
+        "No existen reportes registrados"
+      ],
+      "cuando": "El operador consulta la lista de reportes",
+      "entonces": [
+        "El sistema muestra una lista vacía",
+        "El sistema indica que no hay reportes registrados"
+      ]
+    }
+  ]
+}

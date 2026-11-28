@@ -1,0 +1,45 @@
+{
+  "historia_id": "H6",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Clasificar un reporte con cada opción permitida",
+      "tipo": "exito",
+      "dado": [
+        "Existe un reporte para clasificar",
+        "Se evalúa por separado cada opción: LEVE, MODERADO y SEVERO"
+      ],
+      "cuando": "El operador asigna la clasificación evaluada y guarda",
+      "entonces": [
+        "Al consultar el reporte, el operador ve la clasificación seleccionada"
+      ]
+    },
+    {
+      "titulo": "Rechazar una clasificación no permitida",
+      "tipo": "error",
+      "dado": [
+        "Existe un reporte clasificado como LEVE",
+        "El operador proporciona la clasificación CRITICO"
+      ],
+      "cuando": "El operador intenta guardar la clasificación",
+      "entonces": [
+        "El sistema rechaza la clasificación e indica las opciones permitidas",
+        "Al consultar el reporte, su clasificación sigue siendo LEVE"
+      ]
+    },
+    {
+      "titulo": "Rechazar una clasificación vacía",
+      "tipo": "borde",
+      "dado": [
+        "Existe un reporte clasificado como MODERADO",
+        "El operador deja vacía la clasificación"
+      ],
+      "cuando": "El operador intenta guardar el cambio",
+      "entonces": [
+        "El sistema rechaza el cambio e indica que debe seleccionar una opción permitida",
+        "Al consultar el reporte, su clasificación sigue siendo MODERADO"
+      ]
+    }
+  ]
+}

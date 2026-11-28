@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "historia_id",
+    "invest_ok",
+    "preguntas",
+    "escenarios"
+  ],
+  "properties": {
+    "historia_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "invest_ok": {
+      "type": "boolean"
+    },
+    "preguntas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 5
+      }
+    },
+    "escenarios": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "titulo",
+          "tipo",
+          "dado",
+          "cuando",
+          "entonces"
+        ],
+        "properties": {
+          "titulo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tipo": {
+            "enum": [
+              "exito",
+              "error",
+              "borde"
+            ]
+          },
+          "dado": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "cuando": {
+            "type": "string",
+            "minLength": 1
+          },
+          "entonces": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "invest_ok": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "preguntas": {
+            "minItems": 1,
+            "maxItems": 3
+          },
+          "escenarios": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "escenarios": {
+            "minItems": 2
+          }
+        }
+      }
+    }
+  ]
+}

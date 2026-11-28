@@ -1,0 +1,61 @@
+{
+  "historia_id": "H2",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Adjuntar una fotografía correctamente",
+      "tipo": "exito",
+      "dado": [
+        "El ciudadano tiene un reporte y ha seleccionado una fotografía"
+      ],
+      "cuando": "El ciudadano carga la fotografía y la carga finaliza correctamente",
+      "entonces": [
+        "El sistema asocia la fotografía al reporte",
+        "El sistema confirma la carga exitosa"
+      ]
+    },
+    {
+      "titulo": "Conservar el reporte cuando falla la carga",
+      "tipo": "error",
+      "dado": [
+        "El ciudadano tiene un reporte con datos ingresados",
+        "El ciudadano ha seleccionado una fotografía"
+      ],
+      "cuando": "La carga de la fotografía falla",
+      "entonces": [
+        "El sistema informa del fallo",
+        "El sistema conserva todos los datos del reporte",
+        "El sistema ofrece la opción de reintentar la carga"
+      ]
+    },
+    {
+      "titulo": "Reintentar la carga con éxito",
+      "tipo": "exito",
+      "dado": [
+        "La carga de la fotografía ha fallado",
+        "El sistema conserva los datos del reporte"
+      ],
+      "cuando": "El ciudadano reintenta la carga y esta finaliza correctamente",
+      "entonces": [
+        "El sistema adjunta la fotografía al mismo reporte",
+        "El sistema conserva todos los datos del reporte sin duplicarlo",
+        "El sistema confirma la carga exitosa"
+      ]
+    },
+    {
+      "titulo": "Conservar el reporte ante fallos consecutivos",
+      "tipo": "error",
+      "dado": [
+        "La carga de la fotografía ha fallado",
+        "El sistema conserva los datos del reporte"
+      ],
+      "cuando": "El ciudadano reintenta la carga y esta vuelve a fallar",
+      "entonces": [
+        "El sistema informa del nuevo fallo",
+        "El sistema conserva todos los datos del reporte",
+        "El sistema mantiene disponible la opción de reintentar"
+      ]
+    }
+  ]
+}

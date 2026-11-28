@@ -1,0 +1,18 @@
+**H2 — Criterios de aceptación**
+
+1. **Carga exitosa de la fotografía**\
+   **Dado** que el ciudadano está registrando un reporte y selecciona una fotografía,\
+   **cuando** la carga finaliza correctamente,\
+   **entonces** el sistema adjunta la fotografía al reporte y confirma la carga.
+2. **Fallo en la carga**\
+   **Dado** que el ciudadano intenta cargar una fotografía,\
+   **cuando** la carga falla,\
+   **entonces** el sistema informa del error, conserva los datos del reporte y ofrece la opción de reintentar.
+3. **Reintento exitoso**\
+   **Dado** que la carga falló y los datos del reporte se conservaron,\
+   **cuando** el ciudadano reintenta y la carga finaliza correctamente,\
+   **entonces** el sistema adjunta la fotografía al mismo reporte sin duplicarlo ni perder sus datos.
+4. **Nuevo fallo durante el reintento**\
+   **Dado** que el ciudadano reintenta cargar la fotografía,\
+   **cuando** la carga vuelve a fallar,\
+   **entonces** el sistema mantiene los datos del reporte y permite realizar otro intento.

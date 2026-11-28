@@ -1,0 +1,99 @@
+1.
+
+{\
+"reporte_id": "AT1",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+2.
+
+{\
+"reporte_id": "AT2",\
+"prioridad": "MEDIA",\
+"evidencias": ["grieta extensa"],\
+"justificacion": "El reporte describe una grieta extensa, que corresponde a prioridad media según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+3.
+
+{\
+"reporte_id": "AT3",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El reporte describe un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+4.
+
+{\
+"reporte_id": "AT4",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+5.
+
+{\
+"reporte_id": "AT5",\
+"prioridad": "MEDIA",\
+"evidencias": ["grieta extensa"],\
+"justificacion": "El texto informa una grieta extensa, que corresponde a prioridad media según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+6.
+
+{\
+"reporte_id": "AT1",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El reporte informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+7.
+
+{\
+"reporte_id": "AT2",\
+"prioridad": "MEDIA",\
+"evidencias": ["grieta extensa"],\
+"justificacion": "La grieta extensa descrita corresponde a prioridad media según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+8.
+
+{\
+"reporte_id": "AT3",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El colapso parcial descrito corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+9.
+
+{\
+"reporte_id": "AT4",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El reporte describe un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+10.
+
+{\
+"reporte_id": "AT5",\
+"prioridad": "MEDIA",\
+"evidencias": ["grieta extensa"],\
+"justificacion": "El reporte informa una grieta extensa, que corresponde a prioridad media según las reglas académicas.",\
+"requiere_revision": true\
+}

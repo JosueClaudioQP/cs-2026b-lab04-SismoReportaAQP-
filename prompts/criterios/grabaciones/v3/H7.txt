@@ -1,0 +1,10 @@
+{
+  "historia_id": "H7",
+  "invest_ok": false,
+  "preguntas": [
+    "¿Qué usuario realizará qué tarea y qué resultado espera obtener?",
+    "¿Qué tiempo máximo de respuesta se requiere para esa tarea y bajo qué condiciones se medirá?",
+    "¿Qué características observables definirán que el sistema sea moderno y con qué medida se comprobará que la tarea es fácil de completar?"
+  ],
+  "escenarios": []
+}

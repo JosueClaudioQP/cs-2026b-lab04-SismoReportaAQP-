@@ -1,0 +1,12 @@
+{
+  "name": "sismoreporta-lab09",
+  "private": true,
+  "version": "0.9.0",
+  "scripts": {
+    "eval:criterios": "promptfoo eval -c prompts/criterios/promptfooconfig.yaml --no-cache",
+    "eval:prioridad": "promptfoo eval -c prompts/prioridad/promptfooconfig.yaml --no-cache"
+  },
+  "devDependencies": {
+    "promptfoo": "0.118.0"
+  }
+}

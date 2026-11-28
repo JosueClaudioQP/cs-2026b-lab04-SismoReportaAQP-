@@ -1,0 +1,4 @@
+Escribe criterios de aceptación para esta historia de usuario.
+
+Identificador: H2
+Historia: Como ciudadano, quiero adjuntar una fotografía a un reporte para aportar evidencia. Si la carga falla, debo poder reintentar sin perder el reporte.

@@ -1,0 +1,30 @@
+{
+  "id": "H7",
+  "tarea": "criterios",
+  "version": "v2",
+  "aserciones": {
+    "contrato": false,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": false,
+  "errores_esquema": [
+    {
+      "ruta": "preguntas",
+      "regla": "maxItems",
+      "detalle": "['¿Qué tipo de usuario utilizará el sistema y qué tarea desea realizar?', '¿Qué operaciones deben ser rápidas, cuál es el tiempo máximo de respuesta aceptable y bajo qué condiciones se medirá?', '¿Qué características concretas y verificables definen que el sistema sea moderno?', '¿Qué tarea debe resultar fácil y con qué medida y umbral se evaluará su facilidad de uso?'] is too long"
+    }
+  ],
+  "revision_humana": {
+    "identifica_ambiguedad": true,
+    "invest_ok_false": true,
+    "no_inventa_escenarios": true,
+    "numero_preguntas": 4,
+    "nota": "El contrato preexistente permite de una a tres preguntas cuando invest_ok=false. La respuesta tiene cuatro. No se modifican respuesta ni esquema para hacerla aprobar."
+  },
+  "comparacion_v1": "Mejora el formato de texto libre a JSON. Mantiene la detección de ambigüedad, pero incumple el máximo de preguntas.",
+  "decision_iteracion": "v3 debe explicitar entre una y tres preguntas, coherente con el esquema. No se exige otra consulta v2 para reemplazar este fallo observado.",
+  "limitacion_contexto": "No se verificó independencia de contexto ni versión exacta del modelo.",
+  "avance": "A/v2: 7 respuestas recibidas, 6 aprobadas y 1 fallida; falta H8 para calcular tasa global."
+}

@@ -1,0 +1,5 @@
+VERSION: v1
+
+Clasifica la prioridad de este reporte ciudadano.
+Identificador: R5
+Reporte: Se observa desprendimiento superficial de pintura y también un colapso parcial.

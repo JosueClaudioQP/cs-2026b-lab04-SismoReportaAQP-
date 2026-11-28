@@ -1,0 +1,54 @@
+name: Lab09 Prompts
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  infraestructura:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.estado.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-lab09.txt
+      - run: python -m pytest tests/test_lab09_prompts.py -v
+      - id: estado
+        run: python tools/lab09.py listo >> "$GITHUB_OUTPUT"
+      - name: Estado de la evidencia
+        if: steps.estado.outputs.ready != 'true'
+        run: echo 'EVALUACIÓN PENDIENTE. Faltan grabaciones válidas de v3. Solo se verificó infraestructura.' >> "$GITHUB_STEP_SUMMARY"
+  evaluaciones:
+    needs: infraestructura
+    if: needs.infraestructura.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    env:
+      PROMPTFOO_PYTHON: python
+      PROMPTFOO_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: python -m pip install -r requirements-lab09.txt
+      - run: npm ci
+      - run: python tools/lab09.py comprobar
+      - name: Evaluar ambas tareas con promptfoo
+        run: |
+          mkdir -p resultados/lab09
+          failed=0
+          npx promptfoo eval -c prompts/criterios/promptfooconfig.ci.yaml --no-cache -o resultados/lab09/criterios-ci.json -o resultados/lab09/criterios-ci.html || failed=1
+          npx promptfoo eval -c prompts/prioridad/promptfooconfig.ci.yaml --no-cache -o resultados/lab09/prioridad-ci.json -o resultados/lab09/prioridad-ci.html || failed=1
+          exit "$failed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resultados-lab09
+          path: resultados/lab09/

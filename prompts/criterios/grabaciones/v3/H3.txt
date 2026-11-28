@@ -1,0 +1,62 @@
+{
+  "historia_id": "H3",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Asociar coordenadas dentro de los rangos permitidos",
+      "tipo": "exito",
+      "dado": [
+        "El ciudadano tiene un reporte",
+        "El ciudadano ingresa latitud -16.4 y longitud -71.5"
+      ],
+      "cuando": "El ciudadano guarda las coordenadas del reporte",
+      "entonces": [
+        "El reporte muestra la latitud -16.4 y la longitud -71.5 asociadas"
+      ]
+    },
+    {
+      "titulo": "Aceptar los límites de ambos rangos",
+      "tipo": "borde",
+      "dado": [
+        "El ciudadano tiene un reporte",
+        "Se evalúa por separado cada par de latitud y longitud: (-90, -180), (-90, 180), (90, -180) y (90, 180)"
+      ],
+      "cuando": "El ciudadano guarda el par de coordenadas evaluado",
+      "entonces": [
+        "El sistema acepta el par evaluado",
+        "El reporte muestra ambas coordenadas asociadas con los valores ingresados"
+      ]
+    },
+    {
+      "titulo": "Rechazar una latitud fuera del rango permitido",
+      "tipo": "error",
+      "dado": [
+        "El ciudadano tiene un reporte",
+        "La longitud ingresada es 0",
+        "Se evalúa por separado una latitud de -90.1 y una de 90.1"
+      ],
+      "cuando": "El ciudadano intenta guardar las coordenadas",
+      "entonces": [
+        "El sistema rechaza la asociación de las coordenadas",
+        "El sistema indica que la latitud debe estar entre -90 y 90",
+        "Las coordenadas previamente asociadas al reporte, si existen, se conservan"
+      ]
+    },
+    {
+      "titulo": "Rechazar una longitud fuera del rango permitido",
+      "tipo": "error",
+      "dado": [
+        "El ciudadano tiene un reporte",
+        "La latitud ingresada es 0",
+        "Se evalúa por separado una longitud de -180.1 y una de 180.1"
+      ],
+      "cuando": "El ciudadano intenta guardar las coordenadas",
+      "entonces": [
+        "El sistema rechaza la asociación de las coordenadas",
+        "El sistema indica que la longitud debe estar entre -180 y 180",
+        "Las coordenadas previamente asociadas al reporte, si existen, se conservan"
+      ]
+    }
+  ]
+}

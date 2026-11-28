@@ -1,0 +1,13 @@
+{
+  "modelo": "ChatGPT; versión no indicada por el usuario",
+  "fecha_utc": "2026-11-28T13:46:29.508689+00:00",
+  "fecha_ejecucion": null,
+  "fuente": "Lote de 25 respuestas copiado por el usuario.",
+  "prompt_sha256": "7f13b1f9ea8b84ffcf36b74bf0cd97f9439c89860aec9b212f38dbd9be2a2f01",
+  "respuesta_sha256": "8b630eca7b1ca9fe4f5e1bab7c8c9f8fcbec1f882a93f183c77ab027f5ed8eb6",
+  "respuesta_recibida_sha256": "5b1b6769ec7ed9748a372ad6739728e227dadc77a7032355f0f4f9724eb5d5e4",
+  "recuperacion_copiado_confirmada": true,
+  "confirmacion_usuario": "Sí, solo aparecieron al copiar",
+  "limitaciones": "El historial disponible muestra la solicitud de ejecutar las 25 entradas en conjunto en otro chat. No se verificó aislamiento entre casos ni versión exacta del modelo. Las métricas describen este lote recibido.",
+  "nota": "Fecha de registro, no de ejecución. Plantilla suministrada guardada; uso efectivo completo no verificado."
+}

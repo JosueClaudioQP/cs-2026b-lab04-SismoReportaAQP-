@@ -1,0 +1,19 @@
+{
+  "modelo": "Sol, razonamiento medio; declarado por el usuario; versión exacta no especificada",
+  "fecha_utc": "2026-11-28T14:01:44.768270+00:00",
+  "fecha_ejecucion": null,
+  "prompt_sha256": "2801bdeeb7270100b32b3a39aa48aee4ed15d55c350d006b76f7e2297c39a499",
+  "respuesta_sha256": "71aeb2000d9e1acced1859c4edbd4882436eac75d7738e1382d7e9b16d032cf9",
+  "respuesta_recibida_sha256": "ba56cfd7a6074f3e4b4cec2d6ef164702b3dd39bf3fb9ee1054cc2ea11c9a313",
+  "fuente": "Nueve respuestas numeradas recibidas del usuario",
+  "recuperacion": "Se retira únicamente una barra de fin de línea; copia recibida preservada. Se aplica confirmación previa del usuario sobre este artefacto, sin nueva confirmación específica.",
+  "limitaciones": "Modelo Sol y chats nuevos declarados por usuario; sin trazas para verificación independiente. Versión exacta y parámetros de muestreo no especificados. Fecha de registro, no ejecución.",
+  "confirmacion_usuario": {
+    "respuesta_usuario": "Sol medioo, chats nuevos",
+    "modelo_declarado": "Sol",
+    "razonamiento_declarado": "medio",
+    "contexto_declarado": "Un chat nuevo para cada prompt",
+    "version_exacta_modelo": null,
+    "alcance": "Información declarada por el usuario; no verificada mediante trazas de proveedor."
+  }
+}

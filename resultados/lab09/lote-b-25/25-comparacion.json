@@ -1,0 +1,12 @@
+{
+  "prueba": 25,
+  "referencia": 1,
+  "version": "v1",
+  "id": "R1",
+  "mismo_texto": false,
+  "misma_prioridad_textual": true,
+  "cambio_observado": "describe -> informa",
+  "incluido_en_tasas_8_casos": false,
+  "sustituye_nueve_ejecuciones_variacion": false,
+  "limitacion": "Una repetición adicional no completa el protocolo de tres casos por tres ejecuciones; independencia no verificada."
+}

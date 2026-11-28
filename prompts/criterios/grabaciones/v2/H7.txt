@@ -1,0 +1,11 @@
+{
+  "historia_id": "H7",
+  "invest_ok": false,
+  "preguntas": [
+    "¿Qué tipo de usuario utilizará el sistema y qué tarea desea realizar?",
+    "¿Qué operaciones deben ser rápidas, cuál es el tiempo máximo de respuesta aceptable y bajo qué condiciones se medirá?",
+    "¿Qué características concretas y verificables definen que el sistema sea moderno?",
+    "¿Qué tarea debe resultar fácil y con qué medida y umbral se evaluará su facilidad de uso?"
+  ],
+  "escenarios": []
+}

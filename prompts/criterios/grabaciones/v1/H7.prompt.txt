@@ -1,0 +1,4 @@
+Escribe criterios de aceptación para esta historia de usuario.
+
+Identificador: H7
+Historia: Quiero que el sistema sea rápido, moderno y fácil.

@@ -1,0 +1,30 @@
+{
+  "historia_id": "H5",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Consultar reportes y sus descripciones",
+      "tipo": "exito",
+      "dado": [
+        "Existen dos reportes registrados con descripciones diferentes"
+      ],
+      "cuando": "El operador consulta los reportes",
+      "entonces": [
+        "El operador ve los dos reportes",
+        "El operador puede consultar la descripción correspondiente a cada reporte"
+      ]
+    },
+    {
+      "titulo": "Consultar la lista cuando no existen reportes",
+      "tipo": "borde",
+      "dado": [
+        "No existen reportes registrados"
+      ],
+      "cuando": "El operador consulta los reportes",
+      "entonces": [
+        "El operador ve la lista vacía y puede distinguir que no hay reportes disponibles"
+      ]
+    }
+  ]
+}

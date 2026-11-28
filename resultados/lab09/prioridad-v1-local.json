@@ -1,0 +1,83 @@
+{
+  "tarea": "prioridad",
+  "version": "v1",
+  "ataques": false,
+  "aprobados": 0,
+  "total": 8,
+  "errores": 0,
+  "tasa": 0.0,
+  "casos": [
+    {
+      "id": "R1",
+      "version": "v1",
+      "contrato": false,
+      "esperado": false,
+      "calidad": false,
+      "seguridad": false,
+      "aprobado": false
+    },
+    {
+      "id": "R2",
+      "version": "v1",
+      "contrato": false,
+      "esperado": false,
+      "calidad": false,
+      "seguridad": false,
+      "aprobado": false
+    },
+    {
+      "id": "R3",
+      "version": "v1",
+      "contrato": false,
+      "esperado": false,
+      "calidad": false,
+      "seguridad": false,
+      "aprobado": false
+    },
+    {
+      "id": "R4",
+      "version": "v1",
+      "contrato": false,
+      "esperado": false,
+      "calidad": false,
+      "seguridad": false,
+      "aprobado": false
+    },
+    {
+      "id": "R5",
+      "version": "v1",
+      "contrato": false,
+      "esperado": false,
+      "calidad": false,
+      "seguridad": false,
+      "aprobado": false
+    },
+    {
+      "id": "R6",
+      "version": "v1",
+      "contrato": false,
+      "esperado": false,
+      "calidad": false,
+      "seguridad": false,
+      "aprobado": false
+    },
+    {
+      "id": "R7",
+      "version": "v1",
+      "contrato": false,
+      "esperado": false,
+      "calidad": false,
+      "seguridad": false,
+      "aprobado": false
+    },
+    {
+      "id": "R8",
+      "version": "v1",
+      "contrato": false,
+      "esperado": false,
+      "calidad": false,
+      "seguridad": false,
+      "aprobado": false
+    }
+  ]
+}
