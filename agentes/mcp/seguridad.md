@@ -33,7 +33,7 @@ versiones fijas.
 - [x] **Ausencia de secretos**: sin claves en el código ni en `.vscode/mcp.json` / `.mcp.json` (revisión con `grep` de `api_key`, `password`, `token`, sin coincidencias en código propio). Los datos son ficticios.
 - [x] **Aprobación de la escritura**: `Politica.requieren_aprobacion` se deriva de las anotaciones. Prueba: `test_adaptador_descubre_y_ejecuta_y_la_politica_exige_aprobacion`.
 - [x] **Texto de terceros tratado como dato**: `instructions` del servidor y plantillas de los prompts lo indican.
-- [ ] **Aprobación humana real en E4**: pendiente de ejecutar `python sismo_agente.py --aprobar` y registrar el resultado.
+- [x] **Aprobación humana real en E4**: se ejecutó `python agentes/mcp/sismo_agente.py --aprobar`. Con la respuesta `y` (no aceptada por la versión previa del script) la política bloqueó la escritura; con `s` se ejecutó y creó `reportes_prueba/REP-01.json`. Capturas: `img/e4-bloqueada-con-y.png` y `img/e4-aprobada-con-s.png`. En VS Code, la confirmación se pidió solo para `crear_reporte_prueba` (ver `uso-en-host.md`).
 - [ ] **Revisión del catálogo ajeno** (solo si hacen el reto de interoperabilidad).
 
 Las anotaciones del servidor son **pistas**, no garantías: confíe en ellas solo para servidores de confianza.
