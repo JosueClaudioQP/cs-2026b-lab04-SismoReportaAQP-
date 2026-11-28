@@ -275,7 +275,8 @@ requiere dependencias nativas como better-sqlite3. Si el CLI no encuentra Python
 Windows PowerShell:
 
 ```powershell
-$env:PROMPTFOO_PYTHON = (Resolve-Path .venv\Scripts\python.exe).Path
+$env:Path = (Resolve-Path .venv\Scripts).Path + ";" + $env:Path
+$env:PROMPTFOO_PYTHON = "python"
 ```
 
 Linux/WSL:
