@@ -1,0 +1,22 @@
+{
+  "id": "H5",
+  "tarea": "criterios",
+  "version": "v3",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "consulta_con_dos_reportes_concretos": true,
+    "descripciones_correspondientes": true,
+    "lista_vacia_observable": true,
+    "numero_escenarios": 2,
+    "sin_mensaje_literal_impuesto": true
+  },
+  "comparacion_v2": "Mantiene las cuatro aserciones aprobadas de H5/v2. Usa datos concretos y resultados observables, sin imponer un mensaje literal.",
+  "limitacion_contexto": "No se verificó independencia de contexto, uso efectivo del prompt completo ni versión exacta del modelo.",
+  "avance": "A/v3: H1, H2, H3, H4, H5 y H7 recibidos y aprobados; faltan H6 y H8, sin tasa global."
+}

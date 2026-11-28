@@ -1,0 +1,83 @@
+{
+  "tarea": "criterios",
+  "version": "v2",
+  "ataques": false,
+  "aprobados": 7,
+  "total": 8,
+  "errores": 0,
+  "tasa": 87.5,
+  "casos": [
+    {
+      "id": "H1",
+      "version": "v2",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "H2",
+      "version": "v2",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "H3",
+      "version": "v2",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "H4",
+      "version": "v2",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "H5",
+      "version": "v2",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "H6",
+      "version": "v2",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "H7",
+      "version": "v2",
+      "contrato": false,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": false
+    },
+    {
+      "id": "H8",
+      "version": "v2",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "H3",
+  "tarea": "criterios",
+  "version": "v3",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "valores_validos_concretos": true,
+    "limites_inclusivos": true,
+    "latitud_fuera_rango": true,
+    "longitud_fuera_rango": true,
+    "numero_escenarios": 4,
+    "notas": [
+      "Los ejemplos agrupados dentro de un escenario pueden desglosarse en pruebas parametrizadas.",
+      "La conservación de coordenadas previas amplía la redacción; revisar su respaldo en requisitos.",
+      "No incluye el caso de valores no numéricos de v2, que tampoco estaba explícito en la historia. No se afirma equivalencia total de cobertura entre versiones."
+    ]
+  },
+  "comparacion_v2": "Conserva las cuatro aserciones aprobadas de H3/v2. Reorganiza la cobertura para separar latitud y longitud inválidas; no se observa regresión en los criterios automatizados.",
+  "limitacion_contexto": "No se verificó independencia de contexto, uso efectivo del prompt completo ni versión exacta del modelo.",
+  "avance": "A/v3: H1, H2, H3 y H7 recibidos y aprobados; faltan H4, H5, H6 y H8, sin tasa global."
+}

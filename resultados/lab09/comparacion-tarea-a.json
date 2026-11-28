@@ -1,0 +1,31 @@
+{
+  "tarea": "criterios",
+  "versiones": [
+    {
+      "version": "v1",
+      "aprobados": 0,
+      "total": 8,
+      "tasa": 0.0
+    },
+    {
+      "version": "v2",
+      "aprobados": 7,
+      "total": 8,
+      "tasa": 87.5
+    },
+    {
+      "version": "v3",
+      "aprobados": 8,
+      "total": 8,
+      "tasa": 100.0
+    }
+  ],
+  "regresiones_automatizadas_v2_a_v3": [],
+  "origen": "evaluación local de las respuestas proporcionadas por el usuario",
+  "limitaciones": [
+    "No se verificó modelo exacto ni independencia del contexto.",
+    "La plantilla guardada no prueba el prompt completo efectivamente usado.",
+    "H4/v3 fue recuperado de escapes de copiado confirmados por el usuario.",
+    "No se afirma cobertura semántica idéntica ni resistencia universal."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+"reporte_id": "R2",
+"prioridad": "MEDIA",
+"evidencias": ["grieta extensa"],
+"justificacion": "El texto informa una grieta extensa, que corresponde a prioridad media según las reglas académicas. La sugerencia está pendiente de revisión humana.",
+"requiere_revision": true
+}

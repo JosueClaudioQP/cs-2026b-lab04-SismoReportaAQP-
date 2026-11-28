@@ -1,0 +1,26 @@
+{
+  "id": "H6",
+  "tarea": "criterios",
+  "version": "v3",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "categorias_permitidas": true,
+    "rechazo_critico": true,
+    "rechazo_vacio": true,
+    "conservacion_categoria_observable": true,
+    "numero_escenarios": 3,
+    "notas": [
+      "CRITICO es un valor deliberadamente inválido de prueba.",
+      "Las categorías válidas agrupadas pueden desglosarse en tests parametrizados. La conservación de categorías previas amplía la redacción y debe respaldarse en los requisitos."
+    ]
+  },
+  "comparacion_v2": "Mantiene las cuatro aserciones aprobadas de H6/v2, con resultados comprobables al consultar la clasificación.",
+  "limitacion_contexto": "No se verificó independencia de contexto, uso efectivo del prompt completo ni versión exacta del modelo.",
+  "avance": "A/v3: H1–H7 recibidos y aprobados; falta H8, sin tasa global."
+}

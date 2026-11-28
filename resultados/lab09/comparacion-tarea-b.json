@@ -1,0 +1,27 @@
+{
+  "versiones": [
+    {
+      "version": "v1",
+      "aprobados": 0,
+      "total": 8,
+      "tasa": 0.0,
+      "errores": 0
+    },
+    {
+      "version": "v2",
+      "aprobados": 8,
+      "total": 8,
+      "tasa": 100.0,
+      "errores": 0
+    },
+    {
+      "version": "v3",
+      "aprobados": 8,
+      "total": 8,
+      "tasa": 100.0,
+      "errores": 0
+    }
+  ],
+  "regresiones_v2_v3": [],
+  "nota": "Comparación retrospectiva de lote sin aislamiento verificado; repetición 25 excluida."
+}

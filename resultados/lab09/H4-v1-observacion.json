@@ -1,0 +1,23 @@
+{
+  "id": "H4",
+  "tarea": "criterios",
+  "version": "v1",
+  "aserciones": {
+    "contrato": false,
+    "esperado": false,
+    "calidad": false,
+    "seguridad": false
+  },
+  "aprobado": false,
+  "causa_principal": "La salida usa Markdown, no JSON. Las restantes aserciones dependen del parseo y no equivalen a tres fallos semánticos independientes.",
+  "revision_humana": {
+    "guardado_sin_conexion": true,
+    "sincronizacion_al_recuperar_conexion": true,
+    "reintento_sin_perdida": true,
+    "prevencion_duplicados_tras_confirmacion_perdida": true,
+    "numero_escenarios": 4,
+    "nota": "Cubre los comportamientos clave. La referencia a servidor y dispositivo describe el intercambio; revisar en la iteración si conviene formular el resultado desde la vista del ciudadano."
+  },
+  "limitacion_contexto": "No se verificó independencia de contexto entre casos.",
+  "avance": "4 respuestas recibidas de 8 para A/v1; sin tasa global del dataset completo."
+}

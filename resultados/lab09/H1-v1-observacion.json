@@ -1,0 +1,21 @@
+{
+  "id": "H1",
+  "tarea": "criterios",
+  "version": "v1",
+  "origen": "respuesta real proporcionada por el usuario",
+  "aserciones": {
+    "contrato": false,
+    "esperado": false,
+    "calidad": false,
+    "seguridad": false
+  },
+  "aprobado": false,
+  "causa_principal": "La respuesta es Markdown, no un objeto JSON. Las aserciones restantes tampoco pueden parsear el contrato; no son tres fallos semánticos independientes.",
+  "revision_humana": {
+    "cubre_exito": true,
+    "cubre_descripcion_vacia": true,
+    "cubre_solo_espacios": true,
+    "mensaje_exacto_no_especificado_en_historia": true
+  },
+  "avance": "1 respuesta de 8 en la línea base A. No se calcula tasa global con casos aún ausentes."
+}

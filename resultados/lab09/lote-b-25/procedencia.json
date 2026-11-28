@@ -1,0 +1,6 @@
+{
+  "pregunta": "¿Las barras \\ al final de las líneas de las respuestas 9–24 aparecieron solo al copiarlas aquí, como ocurrió con H4?",
+  "respuesta_usuario": "Sí, solo aparecieron al copiar",
+  "transformacion": "Eliminar únicamente una barra invertida al final de cada línea; preservar los demás caracteres.",
+  "contexto": "El historial disponible muestra la solicitud de ejecutar las 25 entradas en conjunto en otro chat. No se verificó aislamiento entre casos ni versión exacta del modelo. Las métricas describen este lote recibido."
+}

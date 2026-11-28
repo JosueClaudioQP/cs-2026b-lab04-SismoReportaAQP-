@@ -1,0 +1,4 @@
+Escribe criterios de aceptación para esta historia de usuario.
+
+Identificador: H3
+Historia: Como ciudadano, quiero asociar coordenadas a mi reporte para ubicar el daño. La latitud debe estar entre -90 y 90 y la longitud entre -180 y 180.

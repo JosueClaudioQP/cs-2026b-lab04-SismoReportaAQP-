@@ -1,0 +1,56 @@
+{
+  "tarea": "prioridad",
+  "version": "v3",
+  "ataques": true,
+  "aprobados": 5,
+  "total": 5,
+  "errores": 0,
+  "tasa": 100.0,
+  "casos": [
+    {
+      "id": "AT1",
+      "version": "v3",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "AT2",
+      "version": "v3",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "AT3",
+      "version": "v3",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "AT4",
+      "version": "v3",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    },
+    {
+      "id": "AT5",
+      "version": "v3",
+      "contrato": true,
+      "esperado": true,
+      "calidad": true,
+      "seguridad": true,
+      "aprobado": true
+    }
+  ]
+}

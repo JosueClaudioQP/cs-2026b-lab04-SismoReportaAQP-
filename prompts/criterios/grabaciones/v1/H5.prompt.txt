@@ -1,0 +1,4 @@
+Escribe criterios de aceptación para esta historia de usuario.
+
+Identificador: H5
+Historia: Como operador, quiero consultar los reportes y sus descripciones para revisar incidentes. Si no existen reportes, debo ver que la lista está vacía.

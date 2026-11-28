@@ -1,0 +1,4 @@
+Escribe criterios de aceptación para esta historia de usuario.
+
+Identificador: {{id}}
+Historia: {{entrada}}

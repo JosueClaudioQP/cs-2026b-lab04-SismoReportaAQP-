@@ -1,0 +1,24 @@
+{
+  "id": "H2",
+  "tarea": "criterios",
+  "version": "v1",
+  "origen": "respuesta real proporcionada por el usuario",
+  "aserciones": {
+    "contrato": false,
+    "esperado": false,
+    "calidad": false,
+    "seguridad": false
+  },
+  "aprobado": false,
+  "causa_principal": "Respuesta Markdown en lugar de JSON. Las demás aserciones dependen del parseo y no representan fallos semánticos independientes.",
+  "revision_humana": {
+    "carga_exitosa": true,
+    "error_y_conservacion": true,
+    "reintento_exitoso": true,
+    "fallo_reiterado": true,
+    "comportamiento_observable": true,
+    "nota": "No duplicar el reporte amplía la formulación; verificar su respaldo en los requisitos."
+  },
+  "limitacion_contexto": "No consta si se utilizó un chat nuevo. No se afirma independencia de contexto.",
+  "avance": "2 respuestas recibidas de 8 para A/v1; sin tasa global por dataset incompleto."
+}

@@ -1,0 +1,59 @@
+{
+  "historia_id": "H2",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Adjuntar una fotografía al reporte",
+      "tipo": "exito",
+      "dado": [
+        "El ciudadano tiene un reporte y ha seleccionado una fotografía"
+      ],
+      "cuando": "La carga de la fotografía finaliza correctamente",
+      "entonces": [
+        "La fotografía queda adjunta al reporte y puede visualizarse"
+      ]
+    },
+    {
+      "titulo": "Conservar el reporte cuando falla la carga",
+      "tipo": "error",
+      "dado": [
+        "El ciudadano tiene un reporte con datos ingresados",
+        "La fotografía seleccionada está en proceso de carga"
+      ],
+      "cuando": "La carga falla",
+      "entonces": [
+        "El sistema informa que la fotografía no se pudo cargar",
+        "Los datos del reporte se conservan",
+        "El ciudadano puede reintentar la carga"
+      ]
+    },
+    {
+      "titulo": "Adjuntar la fotografía mediante un reintento",
+      "tipo": "exito",
+      "dado": [
+        "La carga de una fotografía ha fallado",
+        "El reporte conserva sus datos"
+      ],
+      "cuando": "El ciudadano reintenta la carga y esta finaliza correctamente",
+      "entonces": [
+        "La fotografía queda adjunta al mismo reporte",
+        "Los datos del reporte se conservan"
+      ]
+    },
+    {
+      "titulo": "Conservar el reporte ante un nuevo fallo",
+      "tipo": "error",
+      "dado": [
+        "La carga de una fotografía ha fallado",
+        "El reporte conserva sus datos"
+      ],
+      "cuando": "El ciudadano reintenta la carga y esta vuelve a fallar",
+      "entonces": [
+        "Los datos del reporte se conservan",
+        "El sistema informa del fallo",
+        "El ciudadano puede volver a reintentar la carga"
+      ]
+    }
+  ]
+}

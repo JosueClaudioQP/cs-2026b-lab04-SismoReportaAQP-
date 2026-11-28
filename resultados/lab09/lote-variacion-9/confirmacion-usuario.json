@@ -1,0 +1,8 @@
+{
+  "respuesta_usuario": "Sol medioo, chats nuevos",
+  "modelo_declarado": "Sol",
+  "razonamiento_declarado": "medio",
+  "contexto_declarado": "Un chat nuevo para cada prompt",
+  "version_exacta_modelo": null,
+  "alcance": "Información declarada por el usuario; no verificada mediante trazas de proveedor."
+}

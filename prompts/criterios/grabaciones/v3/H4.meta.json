@@ -1,0 +1,19 @@
+{
+  "modelo": "ChatGPT; versión no indicada por el usuario",
+  "fecha_utc": "2026-11-28T13:26:56.035873+00:00",
+  "fecha_ejecucion": null,
+  "fuente": "Respuesta copiada por el usuario. Confirmó expresamente que &#x20; y barras de fin de línea solo aparecieron al copiarla.",
+  "recuperacion_transporte": {
+    "confirmacion_usuario": "Solo aparecieron al copiarla",
+    "operaciones": [
+      "Decodificar entidades HTML de espacio",
+      "Eliminar una barra de escape al final de cada línea"
+    ],
+    "contenido_semantico_modificado": false,
+    "copia_recibida": "H4.recibido.txt",
+    "recibido_sha256": "09097c449fc2f073eb6ebe2bc60e2af1b9fdc58e9ad994b4ed4862cc82aa3dc4"
+  },
+  "prompt_sha256": "cecc83378327e48f11cfdee37883dfe81989a7826ce4c9505bc0121bdc4de964",
+  "respuesta_sha256": "ded6dfbc98d2dbfed1a49964a51591fe86515e53679bc4f20d1bf91e2d899d2e",
+  "nota": "La fecha indica registro. El prompt guardado es la plantilla completa suministrada, no una captura verificada de la sesión. No se verificó independencia de contexto ni modelo exacto."
+}

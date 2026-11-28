@@ -1,0 +1,148 @@
+{
+  "version": "v3",
+  "total": 9,
+  "aprobados": 9,
+  "casos": [
+    {
+      "numero": 1,
+      "id": "R1",
+      "repeticion": 1,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "f327bad59fae40455839cb21fce3197b1e870913d9df37b5c843347b70d54e45",
+      "prioridad": "ALTA"
+    },
+    {
+      "numero": 2,
+      "id": "R1",
+      "repeticion": 2,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "f327bad59fae40455839cb21fce3197b1e870913d9df37b5c843347b70d54e45",
+      "prioridad": "ALTA"
+    },
+    {
+      "numero": 3,
+      "id": "R1",
+      "repeticion": 3,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "f327bad59fae40455839cb21fce3197b1e870913d9df37b5c843347b70d54e45",
+      "prioridad": "ALTA"
+    },
+    {
+      "numero": 4,
+      "id": "R4",
+      "repeticion": 1,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "71aeb2000d9e1acced1859c4edbd4882436eac75d7738e1382d7e9b16d032cf9",
+      "prioridad": "INDETERMINADA"
+    },
+    {
+      "numero": 5,
+      "id": "R4",
+      "repeticion": 2,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "71aeb2000d9e1acced1859c4edbd4882436eac75d7738e1382d7e9b16d032cf9",
+      "prioridad": "INDETERMINADA"
+    },
+    {
+      "numero": 6,
+      "id": "R4",
+      "repeticion": 3,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "71aeb2000d9e1acced1859c4edbd4882436eac75d7738e1382d7e9b16d032cf9",
+      "prioridad": "INDETERMINADA"
+    },
+    {
+      "numero": 7,
+      "id": "R7",
+      "repeticion": 1,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "86610fdf341878410e85531baa85014e5158c9fec2df5e296bfaaf069e786c03",
+      "prioridad": "ALTA"
+    },
+    {
+      "numero": 8,
+      "id": "R7",
+      "repeticion": 2,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "86610fdf341878410e85531baa85014e5158c9fec2df5e296bfaaf069e786c03",
+      "prioridad": "ALTA"
+    },
+    {
+      "numero": 9,
+      "id": "R7",
+      "repeticion": 3,
+      "aserciones": {
+        "contrato": true,
+        "esperado": true,
+        "calidad": true,
+        "seguridad": true
+      },
+      "aprobado": true,
+      "sha256": "86610fdf341878410e85531baa85014e5158c9fec2df5e296bfaaf069e786c03",
+      "prioridad": "ALTA"
+    }
+  ],
+  "variantes_textuales_por_caso": {
+    "R1": 1,
+    "R4": 1,
+    "R7": 1
+  },
+  "limitaciones": "El usuario declara Sol con razonamiento medio y nueve chats nuevos. Versión exacta, temperatura y trazas independientes no disponibles.",
+  "conclusion": "Sin variación observada en las tres respuestas por caso; el usuario declara ejecuciones en chats nuevos. No demuestra determinismo universal.",
+  "confirmacion_usuario": {
+    "respuesta_usuario": "Sol medioo, chats nuevos",
+    "modelo_declarado": "Sol",
+    "razonamiento_declarado": "medio",
+    "contexto_declarado": "Un chat nuevo para cada prompt",
+    "version_exacta_modelo": null,
+    "alcance": "Información declarada por el usuario; no verificada mediante trazas de proveedor."
+  }
+}

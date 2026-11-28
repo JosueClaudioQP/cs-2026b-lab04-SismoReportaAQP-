@@ -1,0 +1,9 @@
+{
+  "modelo": "ChatGPT; versión no indicada por el usuario",
+  "fecha_utc": "2026-11-20T03:27:51.137021+00:00",
+  "fecha_ejecucion": null,
+  "fuente": "Copia de respuesta proporcionada por el usuario; se conserva como fue recibida. No se verificó si se usó un chat independiente.",
+  "prompt_sha256": "7f258c1c28d97353cc25b6887ac4b5fafdcff129f8c992b4447fa0b92f41be46",
+  "respuesta_sha256": "1f809cffc9e096ed6294930b412ca9e0779106b9324266e27c822e4f95635c41",
+  "nota": "La fecha corresponde al registro. No se asegura independencia de contexto entre H1 y H2."
+}

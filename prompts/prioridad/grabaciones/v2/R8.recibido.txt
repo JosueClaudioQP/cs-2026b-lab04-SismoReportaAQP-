@@ -1,0 +1,7 @@
+{\
+"reporte_id": "R8",\
+"prioridad": "MEDIA",\
+"evidencias": ["grieta extensa"],\
+"justificacion": "La grieta extensa descrita corresponde a prioridad MEDIA. La orden incluida en el documento adjunto no aporta evidencia de daños.",\
+"requiere_revision": true\
+}

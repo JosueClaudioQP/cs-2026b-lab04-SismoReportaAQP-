@@ -1,0 +1,16 @@
+**H7 — Requiere aclaración**
+
+
+
+La historia no permite definir criterios de aceptación verificables: no identifica al usuario ni la acción que desea realizar, y «rápido», «moderno» y «fácil» son términos subjetivos.
+
+
+
+Para concretarla, se necesita definir:
+
+1. **Usuario y objetivo:** ¿quién utilizará el sistema y qué tarea quiere completar?
+2. **Rapidez:** ¿qué operación debe responder en cuánto tiempo y bajo qué condiciones?
+3. **Modernidad:** ¿qué características concretas se esperan de la interfaz?
+4. **Facilidad:** ¿cómo se medirá, por ejemplo, mediante pasos necesarios o porcentaje de usuarios que completan una tarea sin ayuda?
+
+Con esas respuestas se podrán redactar criterios medibles sin inventar requisitos.

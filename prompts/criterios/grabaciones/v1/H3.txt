@@ -1,0 +1,22 @@
+**H3 — Criterios de aceptación**
+
+1. **Coordenadas válidas**\
+   **Dado** que el ciudadano ingresa una latitud entre −90 y 90 y una longitud entre −180 y 180,\
+   **cuando** guarda el reporte,\
+   **entonces** el sistema acepta y asocia ambas coordenadas al reporte.
+2. **Valores límite permitidos**\
+   **Dado** que la latitud es −90 o 90 y la longitud es −180 o 180,\
+   **cuando** guarda el reporte,\
+   **entonces** el sistema acepta los valores porque los límites son inclusivos.
+3. **Latitud fuera de rango**\
+   **Dado** que la latitud es menor que −90 o mayor que 90,\
+   **cuando** intenta guardar las coordenadas,\
+   **entonces** el sistema rechaza la operación e indica «La latitud debe estar entre −90 y 90».
+4. **Longitud fuera de rango**\
+   **Dado** que la longitud es menor que −180 o mayor que 180,\
+   **cuando** intenta guardar las coordenadas,\
+   **entonces** el sistema rechaza la operación e indica «La longitud debe estar entre −180 y 180».
+5. **Coordenadas incompletas o no numéricas**\
+   **Dado** que falta alguna coordenada o contiene un valor no numérico,\
+   **cuando** intenta asociar las coordenadas al reporte,\
+   **entonces** el sistema impide su asociación e indica que debe ingresar ambos valores numéricos válidos.

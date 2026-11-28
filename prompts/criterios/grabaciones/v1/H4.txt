@@ -1,0 +1,18 @@
+**H4 — Criterios de aceptación**
+
+1. **Guardado sin conexión**\
+   **Dado** que el ciudadano no tiene conexión a Internet y ha ingresado los datos del reporte,\
+   **cuando** selecciona guardar,\
+   **entonces** el sistema conserva el reporte localmente e informa que está pendiente de sincronización.
+2. **Sincronización al recuperar la conexión**\
+   **Dado** que existe un reporte guardado localmente y pendiente de sincronización,\
+   **cuando** se recupera la conexión a Internet,\
+   **entonces** el sistema sincroniza el reporte, conserva sus datos y confirma que fue sincronizado.
+3. **Fallo durante la sincronización**\
+   **Dado** que un reporte pendiente está siendo sincronizado,\
+   **cuando** la conexión se interrumpe o la sincronización falla,\
+   **entonces** el sistema conserva el reporte localmente y permite reintentar sin perder sus datos.
+4. **Prevención de duplicados**\
+   **Dado** que el servidor recibió el reporte, pero el dispositivo no recibió la confirmación,\
+   **cuando** el sistema reintenta la sincronización,\
+   **entonces** reconoce el mismo reporte, mantiene un único registro en el servidor y actualiza su estado local a sincronizado.

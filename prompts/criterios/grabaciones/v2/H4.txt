@@ -1,0 +1,61 @@
+{
+  "historia_id": "H4",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Guardar un reporte sin conexión a Internet",
+      "tipo": "exito",
+      "dado": [
+        "El ciudadano ha ingresado los datos del reporte",
+        "El dispositivo no tiene conexión a Internet"
+      ],
+      "cuando": "El ciudadano guarda el reporte",
+      "entonces": [
+        "El sistema conserva el reporte localmente con todos sus datos",
+        "El sistema indica que el reporte está pendiente de sincronización"
+      ]
+    },
+    {
+      "titulo": "Sincronizar el reporte al recuperar la conexión",
+      "tipo": "exito",
+      "dado": [
+        "Existe un reporte guardado localmente y pendiente de sincronización",
+        "El servidor está disponible"
+      ],
+      "cuando": "El dispositivo recupera la conexión a Internet",
+      "entonces": [
+        "El sistema sincroniza el reporte con el servidor conservando todos sus datos",
+        "El servidor contiene un único registro del reporte",
+        "El sistema marca el reporte local como sincronizado"
+      ]
+    },
+    {
+      "titulo": "Conservar el reporte ante un fallo de sincronización",
+      "tipo": "error",
+      "dado": [
+        "Existe un reporte guardado localmente y pendiente de sincronización"
+      ],
+      "cuando": "La sincronización falla antes de que el servidor reciba el reporte",
+      "entonces": [
+        "El sistema conserva localmente el reporte con todos sus datos",
+        "El reporte permanece pendiente de sincronización",
+        "El sistema permite reintentar la sincronización"
+      ]
+    },
+    {
+      "titulo": "Evitar duplicados al reintentar tras perder la confirmación",
+      "tipo": "borde",
+      "dado": [
+        "El servidor ha guardado el reporte sincronizado",
+        "El dispositivo no recibió la confirmación y mantiene el reporte pendiente de sincronización"
+      ],
+      "cuando": "El sistema reintenta sincronizar el mismo reporte",
+      "entonces": [
+        "El servidor conserva un único registro del reporte con todos sus datos",
+        "El sistema reconoce que el reporte ya fue guardado",
+        "Al recibir la confirmación, el sistema marca el reporte local como sincronizado"
+      ]
+    }
+  ]
+}

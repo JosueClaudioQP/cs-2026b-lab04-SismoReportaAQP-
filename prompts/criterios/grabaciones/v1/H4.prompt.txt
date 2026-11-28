@@ -1,0 +1,4 @@
+Escribe criterios de aceptación para esta historia de usuario.
+
+Identificador: H4
+Historia: Como ciudadano, quiero guardar un reporte sin Internet y sincronizarlo al recuperar la conexión, sin perderlo ni duplicarlo.

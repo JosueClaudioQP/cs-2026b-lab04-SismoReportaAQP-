@@ -1,0 +1,21 @@
+{
+  "id": "H1",
+  "tarea": "criterios",
+  "version": "v2",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "json_sin_envoltura": true,
+    "exito_error_borde": true,
+    "numero_escenarios": 3,
+    "sin_mensaje_exacto_impuesto": true
+  },
+  "comparacion_v1": "H1/v1 incumplía JSON; H1/v2 aprueba las cuatro aserciones. No se infiere una tasa global de v2 con un solo caso.",
+  "limitacion_contexto": "No se verificó independencia de contexto ni versión exacta del modelo.",
+  "avance": "A/v1 completo: 0/8. A/v2: 1 respuesta recibida de 8 y 1 caso aprobado; siete pendientes."
+}

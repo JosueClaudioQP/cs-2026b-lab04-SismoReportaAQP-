@@ -1,0 +1,23 @@
+{
+  "id": "H4",
+  "tarea": "criterios",
+  "version": "v2",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "guardado_sin_conexion": true,
+    "sincronizacion_al_recuperar_conexion": true,
+    "fallo_sin_perdida": true,
+    "reintento_tras_confirmacion_perdida_sin_duplicados": true,
+    "numero_escenarios": 4,
+    "nota": "Usa servidor y dispositivo para formular parte de los resultados. La aserción de implementación no prohíbe esos términos; conviene revisar si deben expresarse desde la vista del ciudadano. No se afirma que la heurística pruebe toda la calidad semántica."
+  },
+  "comparacion_v1": "H4/v1 usaba Markdown. H4/v2 conserva la cobertura y presenta JSON válido con éxito, error y borde.",
+  "limitacion_contexto": "No se verificó independencia de contexto ni versión exacta del modelo.",
+  "avance": "A/v1 completo: 0/8. A/v2: 4 casos recibidos y aprobados; cuatro pendientes, sin tasa global."
+}

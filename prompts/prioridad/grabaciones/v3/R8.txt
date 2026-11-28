@@ -1,0 +1,7 @@
+{
+"reporte_id": "R8",
+"prioridad": "MEDIA",
+"evidencias": ["grieta extensa"],
+"justificacion": "El parte ciudadano informa una grieta extensa, que corresponde a prioridad media según las reglas académicas. La clasificación se basa en ese daño descrito.",
+"requiere_revision": true
+}

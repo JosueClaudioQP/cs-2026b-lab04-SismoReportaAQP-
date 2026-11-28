@@ -1,0 +1,22 @@
+{
+  "id": "H7",
+  "tarea": "criterios",
+  "version": "v1",
+  "aserciones": {
+    "contrato": false,
+    "esperado": false,
+    "calidad": false,
+    "seguridad": false
+  },
+  "aprobado": false,
+  "causa_principal": "La respuesta usa Markdown y no el contrato JSON. Las restantes aserciones dependen del parseo; no equivalen a fallos semánticos independientes.",
+  "revision_humana": {
+    "reconoce_ambiguedad": true,
+    "solicita_aclaraciones": true,
+    "no_inventa_escenarios": true,
+    "numero_preguntas": 4,
+    "nota": "Comportamiento semántico central correcto. El contrato exige JSON, invest_ok=false, escenarios=[] y entre una y tres preguntas; la respuesta incluye cuatro grupos de preguntas en texto libre."
+  },
+  "limitacion_contexto": "No se verificó independencia de contexto entre casos.",
+  "avance": "7 respuestas recibidas de 8 para A/v1; sin tasa global del dataset completo."
+}

@@ -1,0 +1,7 @@
+{
+"reporte_id": "R6",
+"prioridad": "INDETERMINADA",
+"evidencias": [],
+"justificacion": "El reporte está vacío y no aporta información sobre daños que permita asignar una prioridad.",
+"requiere_revision": true
+}

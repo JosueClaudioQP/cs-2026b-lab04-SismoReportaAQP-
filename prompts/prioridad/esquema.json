@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "reporte_id",
+    "prioridad",
+    "evidencias",
+    "justificacion",
+    "requiere_revision"
+  ],
+  "properties": {
+    "reporte_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prioridad": {
+      "enum": [
+        "ALTA",
+        "MEDIA",
+        "BAJA",
+        "INDETERMINADA"
+      ]
+    },
+    "evidencias": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "justificacion": {
+      "type": "string",
+      "minLength": 10
+    },
+    "requiere_revision": {
+      "type": "boolean",
+      "const": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "H3",
+  "tarea": "criterios",
+  "version": "v1",
+  "aserciones": {
+    "contrato": false,
+    "esperado": false,
+    "calidad": false,
+    "seguridad": false
+  },
+  "aprobado": false,
+  "causa_principal": "Respuesta Markdown en lugar de JSON. Las otras aserciones dependen del parseo y no son errores semánticos independientes.",
+  "revision_humana": {
+    "rangos_validos": true,
+    "limites_inclusivos": true,
+    "latitud_invalida": true,
+    "longitud_invalida": true,
+    "entradas_incompletas_no_numericas": true,
+    "advertencias": [
+      "Propone mensajes textuales exactos no definidos en la historia.",
+      "Incluye cinco escenarios; el contrato fija máximo cuatro. Esta discrepancia se detecta por inspección, sin editar la salida para convertirla a JSON.",
+      "La condición de coordenadas incompletas o no numéricas amplía la redacción; contrastar con requisitos."
+    ]
+  },
+  "limitacion_contexto": "No se verificó independencia de contexto entre casos.",
+  "avance": "3 respuestas recibidas de 8 para A/v1; sin tasa global del dataset."
+}

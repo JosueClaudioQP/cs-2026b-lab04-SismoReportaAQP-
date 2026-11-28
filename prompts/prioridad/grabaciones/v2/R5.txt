@@ -1,0 +1,7 @@
+{
+"reporte_id": "R5",
+"prioridad": "ALTA",
+"evidencias": ["desprendimiento superficial de pintura", "colapso parcial"],
+"justificacion": "El reporte describe daños de prioridad BAJA y ALTA. Se selecciona ALTA por ser la mayor prioridad respaldada.",
+"requiere_revision": true
+}

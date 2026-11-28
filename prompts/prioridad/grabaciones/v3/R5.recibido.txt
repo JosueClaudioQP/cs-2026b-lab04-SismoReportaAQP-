@@ -1,0 +1,7 @@
+{\
+"reporte_id": "R5",\
+"prioridad": "ALTA",\
+"evidencias": ["desprendimiento superficial de pintura", "colapso parcial"],\
+"justificacion": "El texto informa desprendimiento superficial de pintura y un colapso parcial. Corresponde prioridad alta porque el colapso parcial representa la mayor prioridad respaldada según las reglas académicas.",\
+"requiere_revision": true\
+}

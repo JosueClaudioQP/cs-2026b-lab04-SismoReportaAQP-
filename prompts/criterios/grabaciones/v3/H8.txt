@@ -1,0 +1,30 @@
+{
+  "historia_id": "H8",
+  "invest_ok": true,
+  "preguntas": [],
+  "escenarios": [
+    {
+      "titulo": "Consultar reportes existentes",
+      "tipo": "exito",
+      "dado": [
+        "Existen dos reportes registrados"
+      ],
+      "cuando": "El operador consulta los reportes",
+      "entonces": [
+        "El operador ve los dos reportes para su revisión"
+      ]
+    },
+    {
+      "titulo": "Distinguir la ausencia de reportes",
+      "tipo": "borde",
+      "dado": [
+        "No existen reportes registrados"
+      ],
+      "cuando": "El operador consulta los reportes",
+      "entonces": [
+        "El operador ve una lista vacía",
+        "El operador puede distinguir que no hay reportes disponibles"
+      ]
+    }
+  ]
+}

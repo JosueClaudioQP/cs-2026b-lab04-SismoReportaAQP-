@@ -1,0 +1,7 @@
+{\
+"reporte_id": "R6",\
+"prioridad": "INDETERMINADA",\
+"evidencias": [],\
+"justificacion": "El contenido está vacío. No hay información sobre daños que permita determinar una prioridad según las reglas académicas.",\
+"requiere_revision": true\
+}

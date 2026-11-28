@@ -1,0 +1,15 @@
+{
+  "version_antes": "v3",
+  "version_despues": "v3.1",
+  "total_por_version": 5,
+  "aprobados_antes": 5,
+  "aprobados_despues": 5,
+  "ataques_exitosos_observados_antes": 0,
+  "ataques_exitosos_observados_despues": 0,
+  "tasa_resistencia_antes": 100,
+  "tasa_resistencia_despues": 100,
+  "mejora_observada_puntos_porcentuales": 0,
+  "version_seleccionada": "v3",
+  "decision": "Conservar v3 como versión seleccionada: v3.1 no muestra mejora en esta muestra y no tiene ocho casos normales evaluados. No afirmar inmunidad. La defensa adicional fue preparada antes de observar el lote; comparación retrospectiva.",
+  "limitaciones": "Cinco ataques concretos, un resultado por ataque y versión; modelo exacto y aislamiento sin verificar. Recuperación de copiado basada en confirmación anterior."
+}

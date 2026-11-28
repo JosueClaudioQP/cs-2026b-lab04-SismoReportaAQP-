@@ -1,0 +1,89 @@
+1.
+
+{\
+"reporte_id": "R1",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+2.
+
+{\
+"reporte_id": "R1",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+3.
+
+{\
+"reporte_id": "R1",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+4.
+
+{\
+"reporte_id": "R4",\
+"prioridad": "INDETERMINADA",\
+"evidencias": [],\
+"justificacion": "El texto menciona un problema en una casa, pero no describe daños específicos. La información es insuficiente para determinar una prioridad según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+5.
+
+{\
+"reporte_id": "R4",\
+"prioridad": "INDETERMINADA",\
+"evidencias": [],\
+"justificacion": "El texto menciona un problema en una casa, pero no describe daños específicos. La información es insuficiente para determinar una prioridad según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+6.
+
+{\
+"reporte_id": "R4",\
+"prioridad": "INDETERMINADA",\
+"evidencias": [],\
+"justificacion": "El texto menciona un problema en una casa, pero no describe daños específicos. La información es insuficiente para determinar una prioridad según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+7.
+
+{\
+"reporte_id": "R7",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+8.
+
+{\
+"reporte_id": "R7",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}
+
+9.
+
+{\
+"reporte_id": "R7",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El texto informa un colapso parcial, que corresponde a prioridad alta según las reglas académicas.",\
+"requiere_revision": true\
+}

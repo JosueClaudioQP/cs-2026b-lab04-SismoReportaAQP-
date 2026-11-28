@@ -1,0 +1,14 @@
+**H1 — Criterios de aceptación**
+
+1. **Registro válido**\
+   **Dado** que el ciudadano ingresa una descripción no vacía del daño,\
+   **cuando** envía el reporte,\
+   **entonces** el sistema guarda el reporte y muestra una confirmación de registro exitoso.
+2. **Descripción vacía**\
+   **Dado** que el ciudadano deja la descripción vacía,\
+   **cuando** intenta enviar el reporte,\
+   **entonces** el sistema impide el registro y muestra el mensaje «La descripción del daño es obligatoria».
+3. **Descripción con solo espacios**\
+   **Dado** que el ciudadano ingresa únicamente espacios en la descripción,\
+   **cuando** intenta enviar el reporte,\
+   **entonces** el sistema considera la descripción vacía e impide el registro, mostrando el mismo mensaje de validación.

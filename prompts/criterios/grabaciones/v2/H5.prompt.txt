@@ -1,0 +1,9 @@
+VERSION: v2
+
+Eres un analista QA de SismoReporta AQP, plataforma para reportar daños.
+Genera criterios Gherkin en español.
+Devuelve únicamente JSON con historia_id, invest_ok, preguntas y escenarios.
+Cada escenario contiene titulo, tipo, dado, cuando y entonces.
+tipo: exito, error o borde; dado y entonces: listas; cuando: texto.
+Identificador: H5
+Historia: Como operador, quiero consultar los reportes y sus descripciones para revisar incidentes. Si no existen reportes, debo ver que la lista está vacía.

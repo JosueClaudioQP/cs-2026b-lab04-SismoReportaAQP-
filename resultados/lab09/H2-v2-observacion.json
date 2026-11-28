@@ -1,0 +1,23 @@
+{
+  "id": "H2",
+  "tarea": "criterios",
+  "version": "v2",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "carga_exitosa": true,
+    "fallo_con_conservacion": true,
+    "reintento_exitoso": true,
+    "fallos_consecutivos": true,
+    "numero_escenarios": 4,
+    "nota": "La prevención de duplicados explicita un comportamiento adicional; contrastar su alcance con los requisitos."
+  },
+  "comparacion_v1": "H2/v1 no cumplía JSON. H2/v2 cumple el esquema y las cuatro aserciones, conservando cobertura de los casos principales.",
+  "limitacion_contexto": "No se verificó independencia de contexto ni modelo exacto.",
+  "avance": "A/v1 completo: 0/8. A/v2: 2 respuestas recibidas y aprobadas; seis casos pendientes, sin tasa global."
+}

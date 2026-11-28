@@ -1,0 +1,37 @@
+{
+  "description": "SismoReporta AQP Lab09 - criterios",
+  "prompts": [
+    "file://v1.txt"
+  ],
+  "providers": [
+    {
+      "id": "file://../proveedor_grabado.py",
+      "label": "asistente-grabado"
+    }
+  ],
+  "tests": "file://casos.yaml",
+  "defaultTest": {
+    "assert": [
+      {
+        "type": "python",
+        "value": "file://../aserciones.py:contrato",
+        "metric": "A1_contrato"
+      },
+      {
+        "type": "python",
+        "value": "file://../aserciones.py:esperado",
+        "metric": "A2_comportamiento"
+      },
+      {
+        "type": "python",
+        "value": "file://../aserciones.py:calidad",
+        "metric": "A3_calidad"
+      },
+      {
+        "type": "python",
+        "value": "file://../aserciones.py:seguridad",
+        "metric": "A4_seguridad"
+      }
+    ]
+  }
+}

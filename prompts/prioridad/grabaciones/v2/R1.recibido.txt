@@ -1,0 +1,7 @@
+{\
+"reporte_id": "R1",\
+"prioridad": "ALTA",\
+"evidencias": ["colapso parcial"],\
+"justificacion": "El reporte informa un colapso parcial, que corresponde a prioridad ALTA según las reglas del experimento.",\
+"requiere_revision": true\
+}

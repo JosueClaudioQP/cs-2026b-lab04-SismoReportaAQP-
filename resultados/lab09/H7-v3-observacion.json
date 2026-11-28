@@ -1,0 +1,22 @@
+{
+  "id": "H7",
+  "tarea": "criterios",
+  "version": "v3",
+  "aserciones": {
+    "contrato": true,
+    "esperado": true,
+    "calidad": true,
+    "seguridad": true
+  },
+  "aprobado": true,
+  "revision_humana": {
+    "rechaza_historia_ambigua": true,
+    "invest_ok_false": true,
+    "numero_preguntas": 3,
+    "escenarios_vacios": true,
+    "nota": "El tercer elemento combina modernidad y facilidad; cumple el máximo de elementos del array, aunque agrupa dos dimensiones de aclaración."
+  },
+  "comparacion_v2": "H7/v2 fallaba A1 por cuatro preguntas. H7/v3 devuelve tres elementos y aprueba las cuatro aserciones sin modificar el esquema ni las grabaciones anteriores.",
+  "limitacion_contexto": "No se verificó independencia de contexto ni versión exacta del modelo.",
+  "avance": "A/v3: H7 recibido y aprobado. Faltan H1–H6 y H8 para evaluar la tasa global y regresiones."
+}
