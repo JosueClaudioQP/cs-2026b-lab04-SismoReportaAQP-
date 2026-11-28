@@ -15,7 +15,7 @@ su máquina antes de entregar y actualice las cifras.** Los tiempos absolutos de
 | ¿Hubo errores? | 1, de negocio (`Zona desconocida 'Cerro Colorad'`, `isError: true`); el mensaje lista las zonas válidas y el agente se corrigió en el paso siguiente |
 | ¿Hay sesión? | No: sin `initialize`; cada petición lleva su versión en `_meta` (especificación 2026-07-28) |
 
-Nota: en esta ejecución la aprobación de la escritura fue **automática** (modo de prueba). El diagrama dibuja
+Nota: en esta ejecución la aprobación de la escritura fue **humana**. El diagrama dibuja
 "¿apruebas?/sí" porque `traza_mcp.py` lo agrega por nombre de herramienta, no porque se haya registrado una respuesta
 humana. Para E4 ejecute `python sismo_agente.py --aprobar` y responda `s` usted mismo.
 

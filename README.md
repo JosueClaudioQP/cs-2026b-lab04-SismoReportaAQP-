@@ -97,4 +97,4 @@ python agentes/mcp/cliente/auditar.py agentes/mcp/servidor_mcp/sismo_mcp.py
 ![Secuencia MCP](agentes/mcp/trazas/mcp_trafico.png)
 
 ### Estado de entrega del Lab 11
-Hecho y verificado en el entorno de preparación: servidor, 23 pruebas, auditor con 2 reglas nuevas, agente vía MCP, traza y métricas, ADR-011. **Pendiente de los integrantes**: capturas de MCP Inspector, las 5 consultas en un host real, la aprobación humana de E4, la revisión de ADR-011, la etiqueta `v1.1-mcp` y el envío al Aula Virtual.
+Hecho y verificado en el entorno de preparación: servidor, 23 pruebas, auditor con 2 reglas nuevas, agente vía MCP, traza y métricas, ADR-011. Evidencias en vivo: capturas de MCP Inspector (`agentes/mcp/pruebas/inspector.md`), 5 consultas en VS Code + Copilot (`agentes/mcp/uso-en-host.md`) y corridas del agente con aprobación humana. **Pendiente**: la revisión final de ADR-011, la etiqueta `v1.1-mcp` y el envío al Aula Virtual.

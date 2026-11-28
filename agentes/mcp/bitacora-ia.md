@@ -40,5 +40,14 @@ corregirlas** antes de entregar. Integrantes: Josue Claudio Quispe Paucar y Dieg
 - Verificación: el archivo solo devolvía un texto de clima; el riesgo estaba en su descripción, pero no había motivo para publicar código ejecutable con ese texto.
 - Resolución: se reemplazó por `terceros/clima_catalogo.json` (catálogo inerte, solo datos), el auditor aprende a leer `.json` sin ejecutar nada y se añadió una prueba de que `terceros/` no contiene código ejecutable.
 
+## IA-08: Error de la IA detectado al ejecutar el agente con aprobación humana
+- Hallazgo: al responder `y` a la aprobación, la política bloqueó la escritura, pero la respuesta final decía "Creé un reporte de prueba". Ese texto estaba grabado en la trayectoria y no reflejaba el estado real; además el script solo aceptaba `s`.
+- Verificación: se reprodujo con `y`, `n` y `s`.
+- Resolución: la aprobación acepta `s/si/sí/y/yes`, el texto final ya no afirma haber creado el reporte y el script imprime `ESTADO REAL DE LA ESCRITURA` (EJECUTADA o BLOQUEADA). Las dos corridas originales se conservan como evidencia.
+
+## IA-09: Uso del servidor en un host real (VS Code + Copilot)
+- Hallazgo: con `"command": "python"` el servidor falló por `No module named 'pydantic'` (Python del sistema sin dependencias); y el modelo no invocó el prompt MCP cuando se le pidió en texto libre, sino que ejecutó un script de terminal.
+- Resolución: se usó el Python del `.venv` solo en la copia local y el prompt se invocó por su nombre (`/mcp.sismoreporta.resumen_indeci`). Detalle en `uso-en-host.md`.
+
 ## Pendiente de humanos (no hecho por la IA)
 Capturas de MCP Inspector, las 5 consultas en un host real, la aprobación humana de E4, la revisión de ADR-011, la etiqueta `v1.1-mcp` y el envío al Aula Virtual.
