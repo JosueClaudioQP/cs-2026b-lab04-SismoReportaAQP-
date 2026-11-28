@@ -1,0 +1,21 @@
+sequenceDiagram
+    autonumber
+    actor U as Humano
+    participant A as Agente (host MCP)
+    participant S as Servidor MCP sismoreporta
+    A->>S: server/discover
+    S-->>A: versiones 2026-07-28 + capacidades
+    A->>S: tools/list
+    S-->>A: 3 herramientas con esquema
+    A->>S: resources/read sismoreporta://escala-danios
+    S-->>A: resultado (resultType=complete)
+    A->>S: tools/call reportes_por_zona
+    S--xA: error (isError=true)
+    A->>S: tools/call reportes_por_zona
+    S-->>A: resultado (resultType=complete)
+    A->>S: tools/call prioridades
+    S-->>A: resultado (resultType=complete)
+    A->>U: ¿apruebas crear_reporte_prueba?
+    U-->>A: sí
+    A->>S: tools/call crear_reporte_prueba
+    S-->>A: resultado (resultType=complete)
