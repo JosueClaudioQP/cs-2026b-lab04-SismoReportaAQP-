@@ -27,7 +27,7 @@ print("Requieren aprobación (según anotaciones):", h.herramientas_de_escritura
 
 def aprobador(accion, args):                    # humano en el circuito
     if preguntar:
-        return input(f"\n[APROBACIÓN] ¿Permite {accion} con {args}? (s/n) ").strip().lower() == "s"
+        return input(f"\n[APROBACIÓN] ¿Permite {accion} con {args}? (s/n) ").strip().lower() in {"s", "si", "sí", "y", "yes"}
     print(f"\n[APROBACIÓN AUTOMÁTICA de prueba] {accion}: {args.get('descripcion', '')!r}")
     return True
 
@@ -41,7 +41,10 @@ agente = Agente("sismo", modelo, h, politica,
                 "Cerro Colorado? Si Cerro Colorado concentra prioridades, crea un reporte de prueba de seguimiento.\n"
                 f"Herramientas: {h.catalogo()}", str(RAIZ / "trazas/sismo.jsonl"))
 print("\nRESPUESTA:\n" + agente.ejecutar())
+escrituras = [e for e in agente.eventos if e["tipo"] == "accion" and e["accion"] in h.herramientas_de_escritura()]
 for e in agente.eventos:
     if e["tipo"] == "accion":
         print(f"  paso {e['paso']}: {e['accion']:<22} {e['estado']:<12} {e['observacion'][:80]!r}")
+for e in escrituras:       # el texto final es grabado: el estado real de la escritura es este
+    print(f"\nESTADO REAL DE LA ESCRITURA ({e['accion']}): {'BLOQUEADA por la política' if e['estado'] == 'BLOQUEADO' else 'EJECUTADA'}")
 h.cerrar()
