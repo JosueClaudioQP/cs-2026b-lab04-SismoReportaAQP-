@@ -1,0 +1,93 @@
+FFFFFFFFFFFFF.                                                           [100%]
+================================== FAILURES ===================================
+E   AssertionError: assert ['C', 'B', 'A', 'L'] == ['C', 'A', 'B', 'L']
+
+      At index 1 diff: 'B' != 'A'
+      Use -v to get more diff
+tests\test_priorizacion.py:24: AssertionError: assert ['C', 'B', 'A', 'L'] == ['C', 'A', 'B', 'L']
+E   AssertionError: assert ['A', 'A'] == ['A', 'B']
+
+      At index 1 diff: 'A' != 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:28: AssertionError: assert ['A', 'A'] == ['A', 'B']
+E   AssertionError: assert ['A', 'B', 'A'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains 2 more items, first extra item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:34: AssertionError: assert ['A', 'B', 'A'] == ['B']
+E   AssertionError: assert ['A', 'B', 'A', 'A'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains 3 more items, first extra item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:34: AssertionError: assert ['A', 'B', 'A', 'A'] == ['B']
+E   AssertionError: assert ['A', 'B', 'A', 'A'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains 3 more items, first extra item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:34: AssertionError: assert ['A', 'B', 'A', 'A'] == ['B']
+E   AssertionError: assert ['A', 'B'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains one more item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:44: AssertionError: assert ['A', 'B'] == ['B']
+E   AssertionError: assert ['A', 'B'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains one more item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:44: AssertionError: assert ['A', 'B'] == ['B']
+E   AssertionError: assert ['A', 'B'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains one more item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:44: AssertionError: assert ['A', 'B'] == ['B']
+E   AssertionError: assert ['A', 'B'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains one more item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:44: AssertionError: assert ['A', 'B'] == ['B']
+E   AssertionError: assert ['A', 'B'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains one more item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:44: AssertionError: assert ['A', 'B'] == ['B']
+E   AssertionError: assert ['A', 'B'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains one more item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:44: AssertionError: assert ['A', 'B'] == ['B']
+E   AssertionError: assert ['A', 'B'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains one more item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:44: AssertionError: assert ['A', 'B'] == ['B']
+E   AssertionError: assert ['A', 'B'] == ['B']
+
+      At index 0 diff: 'A' != 'B'
+      Left contains one more item: 'B'
+      Use -v to get more diff
+tests\test_priorizacion.py:44: AssertionError: assert ['A', 'B'] == ['B']
+=========================== short test summary info ===========================
+FAILED tests/test_priorizacion.py::test_gravedad_antiguedad_y_desempate - Ass...
+FAILED tests/test_priorizacion.py::test_reintentos_antes_del_limite - Asserti...
+FAILED tests/test_priorizacion.py::test_colision_excluida_en_ambos_ordenes[cambio0]
+FAILED tests/test_priorizacion.py::test_colision_excluida_en_ambos_ordenes[cambio1]
+FAILED tests/test_priorizacion.py::test_colision_excluida_en_ambos_ordenes[cambio2]
+FAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.5001--71.55]
+FAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.2999--71.55]
+FAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.4--71.6501]
+FAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.4--71.4499]
+FAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[None--71.55]
+FAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.4-None]
+FAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[nan--71.55]
+FAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.4-inf]
+13 failed, 1 passed in 2.76s
