@@ -1,4 +1,6 @@
 # Experimento cruzado
+Desde la carpeta del repositorio, en Windows inicia cada sesión con `.\.venv\Scripts\python.exe tools\sesion_lab12.py`. El asistente de medición pregunta nombre y tarea, indica la modalidad, prepara un archivo para programar y arranca el cronómetro. Deja abierta la terminal, escribe tu solución en el archivo indicado y vuelve a la terminal para evaluarla. La evaluación conserva la salida del primer intento. Al terminar, comparte el archivo `sesion.json` que indica la terminal y el número de defectos encontrados por el otro integrante. Si una herramienta no produjo una medición, se registra un valor nulo para revisión.
+
 Asignación propuesta en experimento.csv. Realizar las sesiones por separado a partir del mismo commit y sin ver soluciones ajenas. Reservar estas dos tareas complementarias de consulta sobre las filas ya priorizadas.
 
 | Tarea | Criterio verificable |

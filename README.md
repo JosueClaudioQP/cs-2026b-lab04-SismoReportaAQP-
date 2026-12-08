@@ -107,9 +107,10 @@ Con Codex en modo agente se especificó HU-12 y se verificó el nuevo comportami
 flowchart LR
   R["T1 · 13 fallos de 14 pruebas"] --> P["T2 · 6 pruebas pasan · 7/8 compuertas"]
   P --> F["T3 · 14 pruebas pasan · 8/8 compuertas"]
+  B["E5 · prompt sin contexto · 0/14 pruebas · 5/8 compuertas"] -. comparación .-> F
 ```
 
-La medición final del módulo de priorización cubrió 16 de 16 líneas y 4 de 4 ramas. Los resultados del experimento cruzado y de la comparación con el borrador independiente quedan pendientes de las sesiones de los integrantes.
+La versión final cubrió 16 de 16 líneas y 4 de 4 ramas. El borrador de E5 supuso un campo `intensidad` y falló las 14 pruebas del contrato real. Pasó cinco controles estáticos. Falta incorporar las mediciones del experimento de los integrantes.
 
 - [Especificación y escenarios](specs/hu-12/spec.md) y [política propuesta de IA](docs/architecture/adr/012-uso-de-ia.md).
 - [Salidas de compuertas y protocolo del borrador](docs/lab12/comparacion.md), [sesión](docs/lab12/sesion-ia.md), [bitácora](docs/lab12/bitacora-ia.md) y [revisión](docs/lab12/revision-pr.md).
