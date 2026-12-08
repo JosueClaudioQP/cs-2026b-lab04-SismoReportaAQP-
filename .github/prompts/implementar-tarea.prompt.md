@@ -1,0 +1,1 @@
+Implementa únicamente la tarea indicada de specs/hu-12/tasks.md. Lee su especificación, plan y AGENTS.md. Identifica la prueba que justifica el cambio y explica qué código reutilizas. Ejecuta las pruebas y las compuertas locales. Registra los fallos y las decisiones pendientes del equipo en docs/lab12/sesion-ia.md.

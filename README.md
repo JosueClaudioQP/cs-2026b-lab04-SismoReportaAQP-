@@ -98,3 +98,21 @@ python agentes/mcp/cliente/auditar.py agentes/mcp/servidor_mcp/sismo_mcp.py
 
 ### Estado de entrega del Lab 11
 Hecho y verificado en el entorno de preparación: servidor, 23 pruebas, auditor con 2 reglas nuevas, agente vía MCP, traza y métricas, ADR-011. Evidencias en vivo: capturas de MCP Inspector (`agentes/mcp/pruebas/inspector.md`), 5 consultas en VS Code + Copilot (`agentes/mcp/uso-en-host.md`) y corridas del agente con aprobación humana. **Pendiente**: la revisión final de ADR-011, la etiqueta `v1.1-mcp` y el envío al Aula Virtual.
+
+## Desarrollo asistido por IA (Lab 12)
+
+Con Codex en modo agente se especificó HU-12 y se verificó el nuevo comportamiento de `prioridades` en commits separados. La consulta excluye ubicaciones fuera del rectángulo ficticio del ejercicio y los ID contradictorios. Colapsa reintentos idénticos antes de aplicar el límite. La suite local pasó 186 pruebas y se mantuvieron los dos contratos de importación.
+
+```mermaid
+flowchart LR
+  R["T1 · 13 fallos de 14 pruebas"] --> P["T2 · 6 pruebas pasan · 7/8 compuertas"]
+  P --> F["T3 · 14 pruebas pasan · 8/8 compuertas"]
+```
+
+La medición final del módulo de priorización cubrió 16 de 16 líneas y 4 de 4 ramas. Los resultados del experimento cruzado y de la comparación con el borrador independiente quedan pendientes de las sesiones de los integrantes.
+
+- [Especificación y escenarios](specs/hu-12/spec.md) y [política propuesta de IA](docs/architecture/adr/012-uso-de-ia.md).
+- [Salidas de compuertas y protocolo del borrador](docs/lab12/comparacion.md), [sesión](docs/lab12/sesion-ia.md), [bitácora](docs/lab12/bitacora-ia.md) y [revisión](docs/lab12/revision-pr.md).
+- [Protocolo del experimento](docs/lab12/experimento.md), [hoja de medición](docs/lab12/experimento.csv) y [cuestionario](docs/lab12/cuestionario.md).
+
+Con el entorno del repositorio activo, instalar `requirements-lab12.txt` con autorización de red. Desde la raíz, usar `PYTHONPATH=src:.` en Linux o `$env:PYTHONPATH='src;.'` en PowerShell. Ejecutar `python -m pytest -q`, `lint-imports --no-cache` y `python calidad/verificar.py`.
