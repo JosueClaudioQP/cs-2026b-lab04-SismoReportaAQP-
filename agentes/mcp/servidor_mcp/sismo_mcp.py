@@ -22,12 +22,11 @@ from mcp.server.mcpserver.exceptions import ToolError, ResourceError        # no
 from mcp.types import ToolAnnotations                                       # noqa: E402
 from reportes.datos_lab07 import DatosReporte                               # noqa: E402  (dominio del Lab 07)
 from reportes.dominio import EstadoReporte, NivelDanio                      # noqa: E402
+from reportes.priorizacion import priorizar                                  # noqa: E402
 from datos_demo import REPORTES, ZONAS                                      # noqa: E402
 
 NIVELES = [n.value for n in NivelDanio]
 ESTADOS = [e.value for e in EstadoReporte]
-PESO = {"SEVERO": 3, "MODERADO": 2, "LEVE": 1}
-PENDIENTES = {"ENCOLADO", "RECIBIDO", "VERIFICADO"}           # un reporte ATENDIDO ya no es prioridad
 SOLO_LECTURA = ToolAnnotations(read_only_hint=True, open_world_hint=False)
 
 mcp = MCPServer(
@@ -75,10 +74,9 @@ def reportes_por_zona(zona: Annotated[str, Field(max_length=40)] = "",
 def prioridades(limite: Annotated[int, Field(ge=1, le=10)] = 5) -> Prioridades:
     """Reportes a atender primero: excluye ATENDIDOS; orden por nivel (SEVERO>MODERADO>LEVE) y antigüedad.
     limite: 1 a 10 (por defecto 5)."""
-    abiertos = [r for r in REPORTES if r.estado in PENDIENTES]
-    abiertos.sort(key=lambda r: (-PESO[r.nivel], r.recibido))
+    abiertos = priorizar(REPORTES, limite)
     return {"criterio": "nivel de daño y antigüedad",
-            "items": [{"id": r.id, "zona": r.zona, "nivel": r.nivel, "estado": r.estado} for r in abiertos[:limite]]}
+            "items": [{"id": r.id, "zona": r.zona, "nivel": r.nivel, "estado": r.estado} for r in abiertos]}
 
 
 @mcp.tool(title="Crear reporte de prueba",
