@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "S", "C90"]
+ignore = ["S101"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10

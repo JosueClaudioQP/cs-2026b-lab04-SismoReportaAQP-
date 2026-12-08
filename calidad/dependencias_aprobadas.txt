@@ -1,0 +1,15 @@
+# Raíces de importación revisadas para HU-12 y el adaptador MCP
+__future__
+collections
+dataclasses
+datetime
+datos_demo
+json
+math
+mcp
+pathlib
+pydantic
+re
+reportes
+sys
+typing
