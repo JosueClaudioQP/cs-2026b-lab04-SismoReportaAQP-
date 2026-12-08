@@ -72,7 +72,7 @@ def reportes_por_zona(zona: Annotated[str, Field(max_length=40)] = "",
 
 @mcp.tool(title="Prioridades de atención", annotations=SOLO_LECTURA)
 def prioridades(limite: Annotated[int, Field(ge=1, le=10)] = 5) -> Prioridades:
-    """Reportes a atender primero: excluye ATENDIDOS; orden por nivel (SEVERO>MODERADO>LEVE) y antigüedad.
+    """Pendientes dentro del área de prueba, sin duplicados ni IDs en conflicto; orden por gravedad y antigüedad.
     limite: 1 a 10 (por defecto 5)."""
     abiertos = priorizar(REPORTES, limite)
     return {"criterio": "nivel de daño y antigüedad",
