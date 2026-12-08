@@ -1,0 +1,5 @@
+integrante,tarea,modalidad,minutos,iteraciones_ia,compuertas_aprobadas_primer_intento,compuertas_totales,defectos_en_revision,comprende_todo
+Josue,T-A,con IA,,,,,,
+Josue,T-B,sin IA,,,,,,
+Diego,T-A,sin IA,,,,,,
+Diego,T-B,con IA,,,,,,
