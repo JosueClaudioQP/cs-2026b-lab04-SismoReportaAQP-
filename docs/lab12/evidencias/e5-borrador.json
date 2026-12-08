@@ -1,0 +1,34 @@
+{
+  "Dependencias": [
+    true,
+    "aprobadas"
+  ],
+  "Pruebas": [
+    false,
+    "_priorizacion.py::test_colision_excluida_en_ambos_ordenes[cambio2]\nFAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.5001--71.55]\nFAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.2999--71.55]\nFAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.4--71.6501]\nFAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.4--71.4499]\nFAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[None--71.55]\nFAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.4-None]\nFAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[nan--71.55]\nFAILED tests/test_priorizacion.py::test_exterior_o_sin_ubicacion[-16.4-inf]\nFAILED tests/test_priorizacion.py::test_limites_inclusivos_y_estados - TypeEr...\n14 failed in 3.88s"
+  ],
+  "Líneas": [
+    false,
+    "5/8; mínimo 85 %"
+  ],
+  "Ramas": [
+    false,
+    "3/6; mínimo 85 %"
+  ],
+  "Ruff": [
+    true,
+    "All checks passed!"
+  ],
+  "Bandit": [
+    true,
+    "OK"
+  ],
+  "Radon": [
+    true,
+    "A"
+  ],
+  "Secretos": [
+    true,
+    "0 coincidencias"
+  ]
+}
