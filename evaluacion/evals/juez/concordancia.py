@@ -43,7 +43,9 @@ def presentar(nombre_a, nombre_b, a, b):
     print(f"{nombre_a} vs {nombre_b} | exacto {exacto:.1%} | ±1 {cercano:.1%} | κ {valor}")
     for codigo, (nota_a, nota_b) in zip(a, pares, strict=True):
         if nota_a != nota_b:
-            print(f"  {codigo} · {nota_a} / {nota_b} · {a[codigo]['justificacion']} · {b[codigo]['justificacion']}")
+            razon_a = a[codigo]["justificacion"]
+            razon_b = b[codigo]["justificacion"]
+            print(f"  {codigo} · {nota_a} / {nota_b} · {razon_a} · {razon_b}")
 
 
 def main():
