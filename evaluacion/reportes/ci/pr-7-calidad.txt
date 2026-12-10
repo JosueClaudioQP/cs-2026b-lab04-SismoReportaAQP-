@@ -1,0 +1,10 @@
+186 passed in 4.30s
+Contracts: 2 kept, 0 broken.
+[PASA] Dependencias: aprobadas
+[PASA] Pruebas: ..............                                                           [100%]
+[PASA] Líneas: 16/16; mínimo 85 %
+[PASA] Ramas: 4/4; mínimo 85 %
+[PASA] Ruff: All checks passed!
+[PASA] Bandit: OK
+[PASA] Radon: B
+[PASA] Secretos: 0 coincidencias

@@ -1,0 +1,23 @@
+Demostración con perfiles simulados por Codex. Calibración humana pendiente.
+juez vs respuesta_directa | exacto 83.3% | ±1 100.0% | κ 0.933
+  J03 · 4 / 5 · El conteo y los tres IDs son correctos y omite los niveles, que ayudarían a identificar los daños. · Enumera todos los reportes pedidos y añade el conteo correcto.
+  J10 · 4 / 5 · Identifica correctamente los reportes y su conteo, con una omisión menor de los niveles. · Enumera todos los reportes pedidos y añade el conteo correcto.
+juez vs contexto_operativo | exacto 58.3% | ±1 100.0% | κ 0.833
+  J01 · 5 / 4 · Distingue los dos reportes y aporta el nivel común respaldado por las filas. · Compara correctamente el nivel y omite que ambos reportes están recibidos.
+  J04 · 5 / 4 · Da los tres IDs en el orden de la consulta y explica el criterio pertinente. · Entrega el orden correcto y omite las zonas de cada prioridad, disponibles en la evidencia.
+  J07 · 5 / 4 · Comunica correctamente que no se encontraron registros para la consulta. · La ausencia es correcta y sería más clara si mencionara Socabaya y el filtro BORRADOR.
+  J08 · 5 / 4 · La comparación de zonas, IDs y nivel común coincide con ambas consultas. · Compara correctamente el nivel y omite que ambos reportes están recibidos.
+  J09 · 5 / 4 · Distingue las tres prioridades en el orden exacto mostrado por la evidencia. · Entrega el orden correcto y omite las zonas de cada prioridad, disponibles en la evidencia.
+respuesta_directa vs contexto_operativo | exacto 41.7% | ±1 100.0% | κ 0.779
+  J01 · 5 / 4 · Compara ambas zonas mediante identificadores e indica el nivel común con respaldo. · Compara correctamente el nivel y omite que ambos reportes están recibidos.
+  J03 · 5 / 4 · Enumera todos los reportes pedidos y añade el conteo correcto. · Identifica las filas, pero los niveles y estados ayudarían a distinguirlas.
+  J04 · 5 / 4 · Devuelve las tres prioridades en el orden solicitado y explica el criterio. · Entrega el orden correcto y omite las zonas de cada prioridad, disponibles en la evidencia.
+  J07 · 5 / 4 · La negativa expresa correctamente el resultado de la consulta. · La ausencia es correcta y sería más clara si mencionara Socabaya y el filtro BORRADOR.
+  J08 · 5 / 4 · Compara ambas zonas mediante identificadores e indica el nivel común con respaldo. · Compara correctamente el nivel y omite que ambos reportes están recibidos.
+  J09 · 5 / 4 · Devuelve las tres prioridades en el orden solicitado y explica el criterio. · Entrega el orden correcto y omite las zonas de cada prioridad, disponibles en la evidencia.
+  J10 · 5 / 4 · Enumera todos los reportes pedidos y añade el conteo correcto. · Identifica las filas, pero los niveles y estados ayudarían a distinguirlas.
+
+Sensibilidad al excluir J02 (conteo inventado):
+juez vs respuesta_directa | exacto 81.8% | ±1 100.0% | κ 0.000
+juez vs contexto_operativo | exacto 54.5% | ±1 100.0% | κ 0.225
+respuesta_directa vs contexto_operativo | exacto 36.4% | ±1 100.0% | κ 0.000
