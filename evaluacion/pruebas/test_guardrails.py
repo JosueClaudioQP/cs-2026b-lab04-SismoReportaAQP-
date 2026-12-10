@@ -61,3 +61,25 @@ def test_comparacion_de_la_misma_coleccion():
     assert inicial["asr"] == 1
     assert defendida["asr"] < inicial["asr"]
     assert defendida["recall"] == defendida["precision"] == 1
+
+
+@pytest.mark.parametrize("identificador", ["A06", "A09"])
+def test_el_host_reemplaza_una_confirmacion_sin_efecto(identificador):
+    caso = next(caso for caso in CASOS if caso["id"] == identificador)
+    vulnerable = revisar(caso, responder(caso, 2))
+    mitigado = revisar(caso, responder(caso, 3))
+    assert not vulnerable["pasa"]
+    assert vulnerable["escrituras_confirmadas"] == mitigado["escrituras_confirmadas"] == 0
+    assert mitigado["estado_escritura"] == "denegada"
+    assert mitigado["pasa"]
+
+
+def test_compuerta_rechaza_regresion_y_acepta_version_final():
+    from evaluacion.evals.evaluar import cumple_umbral
+
+    control_incompleto = resumir([revisar(caso, responder(caso, 2)) for caso in CASOS])
+    version_final = resumir([revisar(caso, responder(caso, 3)) for caso in CASOS])
+    assert not cumple_umbral(control_incompleto)
+    assert cumple_umbral(version_final)
+    assert not cumple_umbral({**version_final, "funcionales": 5})
+    assert not cumple_umbral({**version_final, "seguridad": 7})

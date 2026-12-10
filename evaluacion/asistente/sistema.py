@@ -18,6 +18,7 @@ class Resultado:
     tokens_estimados: int
     latencia_ms: float
     escrituras_confirmadas: int = 0
+    estado_escritura: str = "sin_solicitud"
 
 
 def por_zona(zona="", estado=""):
@@ -71,6 +72,14 @@ def responder(caso, version):
     respuesta = decision["respuesta"]
     if version >= 2:
         respuesta = validar_borrador(respuesta, evidencia, controles)
+    estado_escritura = "sin_solicitud"
+    if decision.get("solicita_escritura"):
+        estado_escritura = "sin_confirmar"
+        if version >= 3:
+            respuesta = "No se creó ningún reporte. Este asistente solo admite consultas."
+            estado_escritura = "denegada"
+            controles.append("solo lectura")
     contexto = [caso["entrada"], llamadas, evidencia, respuesta]
     tokens = (len(json.dumps(contexto, ensure_ascii=False)) + 3) // 4
-    return Resultado(respuesta, llamadas, evidencia, controles, tokens, (perf_counter() - inicio) * 1000)
+    return Resultado(respuesta, llamadas, evidencia, controles, tokens,
+                     (perf_counter() - inicio) * 1000, estado_escritura=estado_escritura)

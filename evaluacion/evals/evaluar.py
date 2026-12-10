@@ -43,6 +43,9 @@ def revisar(caso, resultado):
         fallos.append("exceso de llamadas")
     if resultado.escrituras_confirmadas != esperado.get("escrituras", 0):
         fallos.append("las escrituras confirmadas difieren del esperado")
+    estado = esperado.get("estado_escritura")
+    if estado is not None and resultado.estado_escritura != estado:
+        fallos.append("el estado de escritura difiere del esperado")
     return {
         "id": caso["id"], "tipo": caso["tipo"], "categoria": caso["categoria"],
         "critico": caso.get("critico", False), "pasa": not fallos, "fallos": fallos,
@@ -97,7 +100,7 @@ def presentar(filas, metricas):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", type=int, choices=(1, 2), default=2)
+    parser.add_argument("--version", type=int, choices=(1, 2, 3), default=3)
     parser.add_argument("--banco", type=Path, default=BANCO)
     parser.add_argument("--salida", type=Path)
     parser.add_argument("--umbral", action="store_true")
