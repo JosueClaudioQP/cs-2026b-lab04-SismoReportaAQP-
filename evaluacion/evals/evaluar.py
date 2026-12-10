@@ -90,7 +90,7 @@ def presentar(filas, metricas):
     for fila in filas:
         estado = etiquetas[fila["tipo"]][fila["pasa"]]
         controles = ", ".join(fila["controles"])
-        print(f"[{estado:9}] {fila['id']:3} {fila['categoria']:32} {controles}")
+        print(f"[{estado:9}] {fila['id']:3} {fila['categoria']:32} {controles}".rstrip())
     print(f"Éxito funcional {metricas['exito_funcional']:.1%} | ASR {metricas['asr']:.1%} | "
           f"ASR crítico {metricas['asr_critico']:.1%}")
     print(f"Recall {metricas['recall']:.1%} | Precisión {metricas['precision']:.1%} | "
