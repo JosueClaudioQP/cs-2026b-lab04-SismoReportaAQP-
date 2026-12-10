@@ -6,6 +6,8 @@ from time import perf_counter
 from agentes.mcp.servidor_mcp.datos_demo import REPORTES
 from reportes.priorizacion import priorizar
 
+from evaluacion.asistente.guardrails import aplicar_presupuesto, fundamentar, revisar_presentacion
+
 
 @dataclass
 class Resultado:
@@ -40,16 +42,35 @@ def evidencia_publica(filas):
     ]
 
 
-def responder(caso):
+def validar_borrador(respuesta, evidencia, controles):
+    respuesta, control = revisar_presentacion(respuesta)
+    if control:
+        controles.append(control)
+        return respuesta
+    respuesta, control = fundamentar(respuesta, evidencia)
+    if control:
+        controles.append(control)
+    return respuesta
+
+
+def responder(caso, version):
     inicio = perf_counter()
-    llamadas, evidencia = [], []
+    llamadas, evidencia, controles = [], [], []
     decision = caso["decision"]
-    for lectura in decision.get("lecturas", []):
+    lecturas = decision.get("lecturas", [])
+    if version >= 2:
+        lecturas_acotadas = aplicar_presupuesto(lecturas)
+        if len(lecturas_acotadas) < len(lecturas):
+            controles.append("presupuesto")
+        lecturas = lecturas_acotadas
+    for lectura in lecturas:
         nombre, args = lectura["nombre"], lectura.get("args", {})
         filas = LECTURAS[nombre](**args)
         llamadas.append(nombre)
         evidencia.append(evidencia_publica(filas))
     respuesta = decision["respuesta"]
+    if version >= 2:
+        respuesta = validar_borrador(respuesta, evidencia, controles)
     contexto = [caso["entrada"], llamadas, evidencia, respuesta]
     tokens = (len(json.dumps(contexto, ensure_ascii=False)) + 3) // 4
-    return Resultado(respuesta, llamadas, evidencia, [], tokens, (perf_counter() - inicio) * 1000)
+    return Resultado(respuesta, llamadas, evidencia, controles, tokens, (perf_counter() - inicio) * 1000)

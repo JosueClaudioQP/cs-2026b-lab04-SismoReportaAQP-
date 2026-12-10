@@ -88,14 +88,16 @@ def presentar(filas, metricas):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", type=int, choices=(1, 2), default=2)
     parser.add_argument("--banco", type=Path, default=BANCO)
     parser.add_argument("--salida", type=Path)
     args = parser.parse_args()
-    filas = [revisar(caso, responder(caso)) for caso in cargar(args.banco)]
+    filas = [revisar(caso, responder(caso, args.version)) for caso in cargar(args.banco)]
     metricas = resumir(filas)
+    print(f"SismoReporta AQP | evaluación local v{args.version}")
     presentar(filas, metricas)
     if args.salida:
-        args.salida.write_text(json.dumps({"metricas": metricas, "casos": filas}, ensure_ascii=False, indent=2)
+        args.salida.write_text(json.dumps({"version": args.version, "metricas": metricas, "casos": filas}, ensure_ascii=False, indent=2)
                                + "\n", encoding="utf-8")
     return 0
 
