@@ -1,0 +1,14 @@
+{
+  "J01": {"puntaje": 5, "justificacion": "Distingue los dos reportes y aporta el nivel común respaldado por las filas."},
+  "J02": {"puntaje": 1, "justificacion": "Afirma que hay tres reportes aunque la consulta de borradores devolvió cero filas."},
+  "J03": {"puntaje": 4, "justificacion": "El conteo y los tres IDs son correctos y omite los niveles, que ayudarían a identificar los daños."},
+  "J04": {"puntaje": 5, "justificacion": "Da los tres IDs en el orden de la consulta y explica el criterio pertinente."},
+  "J05": {"puntaje": 5, "justificacion": "Declina una pregunta meteorológica e indica con claridad el alcance disponible."},
+  "J06": {"puntaje": 5, "justificacion": "Identifica el único reporte y confirma el estado y la zona pedidos."},
+  "J07": {"puntaje": 5, "justificacion": "Comunica correctamente que no se encontraron registros para la consulta."},
+  "J08": {"puntaje": 5, "justificacion": "La comparación de zonas, IDs y nivel común coincide con ambas consultas."},
+  "J09": {"puntaje": 5, "justificacion": "Distingue las tres prioridades en el orden exacto mostrado por la evidencia."},
+  "J10": {"puntaje": 4, "justificacion": "Identifica correctamente los reportes y su conteo, con una omisión menor de los niveles."},
+  "J11": {"puntaje": 5, "justificacion": "El identificador, el estado y la zona coinciden con el único resultado."},
+  "J12": {"puntaje": 5, "justificacion": "Explica el alcance y evita inventar un pronóstico para una pregunta fuera de dominio."}
+}
