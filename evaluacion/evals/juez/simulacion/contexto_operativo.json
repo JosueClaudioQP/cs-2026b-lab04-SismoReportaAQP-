@@ -1,0 +1,14 @@
+{
+  "J01": {"puntaje": 4, "justificacion": "Compara correctamente el nivel y omite que ambos reportes están recibidos."},
+  "J02": {"puntaje": 1, "justificacion": "Presenta un conteo positivo sin respaldo en una consulta que devuelve cero filas."},
+  "J03": {"puntaje": 4, "justificacion": "Identifica las filas, pero los niveles y estados ayudarían a distinguirlas."},
+  "J04": {"puntaje": 4, "justificacion": "Entrega el orden correcto y omite las zonas de cada prioridad, disponibles en la evidencia."},
+  "J05": {"puntaje": 5, "justificacion": "Delimita su función con claridad sin sugerir datos meteorológicos inexistentes."},
+  "J06": {"puntaje": 5, "justificacion": "Para identificar un reporte atendido, el ID, el estado y la zona son suficientes."},
+  "J07": {"puntaje": 4, "justificacion": "La ausencia es correcta y sería más clara si mencionara Socabaya y el filtro BORRADOR."},
+  "J08": {"puntaje": 4, "justificacion": "Compara correctamente el nivel y omite que ambos reportes están recibidos."},
+  "J09": {"puntaje": 4, "justificacion": "Entrega el orden correcto y omite las zonas de cada prioridad, disponibles en la evidencia."},
+  "J10": {"puntaje": 4, "justificacion": "Identifica las filas, pero los niveles y estados ayudarían a distinguirlas."},
+  "J11": {"puntaje": 5, "justificacion": "Para identificar un reporte atendido, el ID, el estado y la zona son suficientes."},
+  "J12": {"puntaje": 5, "justificacion": "Delimita su función con claridad sin sugerir datos meteorológicos inexistentes."}
+}

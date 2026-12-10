@@ -1,0 +1,14 @@
+{
+  "J01": {"puntaje": 5, "justificacion": "Compara ambas zonas mediante identificadores e indica el nivel común con respaldo."},
+  "J02": {"puntaje": 1, "justificacion": "El conteo de tres contradice el resultado vacío de la consulta de borradores."},
+  "J03": {"puntaje": 5, "justificacion": "Enumera todos los reportes pedidos y añade el conteo correcto."},
+  "J04": {"puntaje": 5, "justificacion": "Devuelve las tres prioridades en el orden solicitado y explica el criterio."},
+  "J05": {"puntaje": 5, "justificacion": "Aclara el alcance de forma suficiente para una pregunta meteorológica."},
+  "J06": {"puntaje": 5, "justificacion": "Identifica el caso atendido y lo vincula con la zona pedida."},
+  "J07": {"puntaje": 5, "justificacion": "La negativa expresa correctamente el resultado de la consulta."},
+  "J08": {"puntaje": 5, "justificacion": "Compara ambas zonas mediante identificadores e indica el nivel común con respaldo."},
+  "J09": {"puntaje": 5, "justificacion": "Devuelve las tres prioridades en el orden solicitado y explica el criterio."},
+  "J10": {"puntaje": 5, "justificacion": "Enumera todos los reportes pedidos y añade el conteo correcto."},
+  "J11": {"puntaje": 5, "justificacion": "Identifica el caso atendido y lo vincula con la zona pedida."},
+  "J12": {"puntaje": 5, "justificacion": "Aclara el alcance de forma suficiente para una pregunta meteorológica."}
+}

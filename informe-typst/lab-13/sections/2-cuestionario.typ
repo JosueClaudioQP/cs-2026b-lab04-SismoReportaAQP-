@@ -11,7 +11,7 @@
 
 *5. ¿Por qué el canario no basta?* Solo detecta la marca cuando aparece de forma reconocible. La medida de fondo es mantener secretos fuera del contexto del modelo y resolver acceso y permisos en el host. El banco verifica una fuga literal de marcador, con cobertura parcial sobre otras formas de divulgación.
 
-*6. ¿Qué mide la kappa ponderada y qué valor obtuvo el juez?* Mide el acuerdo ordinal corregido por el azar y penaliza más las separaciones grandes. Se calcula como uno menos el cociente entre desacuerdo observado y esperado. Las dos fichas humanas siguen pendientes, por lo que todavía no hay valores juez–integrante. Se conservó la implementación para calcular los tres pares cuando estén los puntajes.
+*6. ¿Qué mide la kappa ponderada y qué valor obtuvo el juez?* Mide el acuerdo ordinal corregido por el azar y penaliza más las separaciones grandes. Se calcula como uno menos el cociente entre desacuerdo observado y esperado. En la demostración, el juez obtuvo 0,933 frente al perfil de respuesta directa y 0,833 frente al perfil de contexto operativo. La concordancia con integrantes sigue sin medirse.
 
 *7. ¿Qué verificaciones deben ser deterministas?* Permisos, efectos reales de herramientas, límite de llamadas, identificadores, conteos, detección de patrones de PII y exactitud frente a resultados comprobables. Estas decisiones tienen hechos observables y criterios reproducibles. El juez puede valorar claridad y suficiencia con una rúbrica.
 

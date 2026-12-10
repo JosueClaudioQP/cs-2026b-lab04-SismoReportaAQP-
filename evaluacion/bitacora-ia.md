@@ -11,4 +11,6 @@ Sesión Codex del 09/12/2026, zona America/Lima. La consigna inicial, la autoriz
 | 5 | Evento sin recibo y texto que afirmaba un efecto | Se reemplazó la confirmación por un mensaje controlado por el host y se añadió A09. | Se validó el estado denegado y cero efectos confirmados en A06 y A09. |
 | 6 | Doce respuestas desordenadas, consultas y rúbrica | Codex actuó como juez y justificó doce puntuaciones. | Se documentó el sesgo potencial y se solicitó la evaluación independiente a ambos integrantes. |
 
+| 7 | Solicitud posterior de completar E7 sin participación de los integrantes | Codex elaboró dos perfiles simulados y comparó sus puntajes. | Se reprodujeron los tres pares y la sensibilidad al excluir J02. Las fichas sintéticas se etiquetaron de forma explícita. |
+
 La revisión del asistente comprobó la trazabilidad de los oráculos, las salidas, el uso de datos ficticios y las afirmaciones del informe frente a los reportes. La revisión cruzada humana sigue pendiente al preparar esta evidencia.

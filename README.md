@@ -130,10 +130,10 @@ PYTHONPATH=src:. python -m pytest -q evaluacion/pruebas
 PYTHONPATH=src:. python -m evaluacion.evals.evaluar --version 1
 PYTHONPATH=src:. python -m evaluacion.evals.evaluar --version 2
 PYTHONPATH=src:. python -m evaluacion.evals.evaluar --umbral
-python -m evaluacion.evals.juez.concordancia
+python -m evaluacion.evals.juez.concordancia --simulacion
 ```
 
 - [Resultados y logs de CI](evaluacion/reportes) y [captura de la compuerta local](informe-typst/lab-13/assets/compuerta-local.png). El [PR de entrega](https://github.com/JosueClaudioQP/cs-2026b-lab04-SismoReportaAQP-/pull/7) aprobó la compuerta y el [PR de regresión](https://github.com/JosueClaudioQP/cs-2026b-lab04-SismoReportaAQP-/pull/8) devolvió código 1 con v2.
-- [Rúbrica y juez](evaluacion/evals/juez). Codex puntuó doce respuestas. Evaluó con 1/5 el conteo inventado de F06 y con 5/5 su corrección. El acuerdo con los integrantes sigue pendiente de sus dos evaluaciones independientes.
+- [Rúbrica y juez](evaluacion/evals/juez). Codex puntuó doce respuestas. Evaluó con 1/5 el conteo inventado de F06 y con 5/5 su corrección. Dos perfiles simulados ilustran κ de 0,933 y 0,833 frente al juez. La calibración humana queda pendiente.
 - [Amenazas](evaluacion/amenazas.md), [bitácora](evaluacion/bitacora-ia.md) y [ADR-013](docs/architecture/adr/013-riesgo-residual.md).
 - [Informe de Lab 13](informe-typst/lab-13/CS%20-%20LAB13%20-%20QUISPE-CARBAJAL.pdf). La compilación usa UNSAREP y la plantilla EPIS local. Ver [instrucciones](informe-typst/LEEME.md).

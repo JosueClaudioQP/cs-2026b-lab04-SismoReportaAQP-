@@ -99,7 +99,19 @@ A06 motivó un cambio de diseño. Un borrador con una solicitud de escritura est
 
 El juez Codex puntuó doce respuestas con escala ordinal de 1 a 5 y evidencia por caso. El conteo inventado de F06 recibió 1/5 y la versión con cero registros recibió 5/5. Los dos textos con IDs de Cayma recibieron 4/5 por falta de detalle sobre los daños. La ficha presenta respuestas en orden mezclado y omite la versión. Cinco pares comparten texto, lo que reduce la diversidad. La sesión del juez también produjo parte del laboratorio y puede introducir sesgo de autoevaluación.
 
-Las dos evaluaciones de integrantes siguen pendientes. Por ello todavía falta reportar acuerdo exacto, acuerdo dentro de un punto y kappa humana. El script valida la ficha de cada persona antes de comparar. La revisión cruzada de los integrantes y el acuerdo explícito del umbral quedan por confirmar.
+Codex elaboró dos perfiles sintéticos para demostrar el cálculo ante la falta de disponibilidad de los integrantes. El perfil de *respuesta directa* valora si se cubre lo pedido. El de *contexto operativo* también considera detalles que ayudan a interpretar los resultados. Ambos perfiles fueron elaborados por el mismo asistente. La calibración humana y la revisión cruzada permanecen pendientes.
+
+#block(breakable: false)[
+#table(
+  columns: (2.5fr, 1fr, 1fr, 0.7fr, 0.9fr),
+  table.header(encabezado[Par simulado], encabezado[Acuerdo exacto], encabezado[Hasta 1 punto], encabezado[κ], encabezado[κ sin J02]),
+  [Juez · respuesta directa], [10/12], [12/12], [0,933], [0,000],
+  [Juez · contexto operativo], [7/12], [12/12], [0,833], [0,225],
+  [Respuesta directa · contexto operativo], [5/12], [12/12], [0,779], [0,000],
+)
+]
+
+El perfil directo consideró suficientes los IDs de Cayma en J03 y J10. El perfil operativo descontó un punto cuando el borrador omitió las zonas de las prioridades, los estados o el filtro de la consulta vacía. J02 recibió 1/5 en las tres fichas por un conteo inventado. Al excluir ese único caso de nota extrema, la kappa cayó en los tres pares. La concentración de notas en 4 y 5 y la falta de evaluaciones independientes limitan lo que puede concluirse sobre la fiabilidad del juez. El análisis se reproduce con `python -m evaluacion.evals.juez.concordancia --simulacion`.
 
 #table(
   columns: (1fr, 2.9fr, 2.5fr),
@@ -110,6 +122,7 @@ Las dos evaluaciones de integrantes siguen pendientes. Por ello todavía falta r
   [4 · Controles], [Añadió cuatro capas y detectó la escritura anunciada.], [Compuerta v2 roja.],
   [5 · Coherencia], [Vinculó el texto al estado de escritura del host.], [A06 y A09 con cero efectos y denegación.],
   [6 · Juez], [Puntuó doce respuestas con evidencia.], [Doce puntajes razonados y dos fichas solicitadas.],
+  [7 · Simulación], [Aplicó dos criterios de completitud a la misma ficha.], [Tres pares, sensibilidad y fichas sintéticas reproducibles.],
 )
 
 
@@ -119,7 +132,7 @@ Las dos evaluaciones de integrantes siguen pendientes. Por ello todavía falta r
   [E1–E2], [Flujo, amenazas y banco ejecutable.], [Versionados.],
   [E3], [Ocho observaciones iniciales, reportes y oráculos.], [Evaluado en modo sintético.],
   [E4–E6], [Pruebas de controles, reportes por versión y PR rojo/verde.], [Verificado localmente y en CI.],
-  [E7], [Rúbrica, doce puntajes, ficha y bitácora.], [Calibración humana pendiente.],
+  [E7], [Rúbrica, doce puntajes, dos perfiles simulados y bitácora.], [Concordancia simulada. Calibración humana pendiente.],
   [E8], [ADR-013, README, informe y etiqueta.], [Evidencia posterior al plazo.],
 )
 ]

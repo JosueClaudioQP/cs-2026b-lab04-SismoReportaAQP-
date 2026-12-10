@@ -1,11 +1,25 @@
-# E7 · Protocolo y estado de la calibración
+# E7 · Juez y demostración de concordancia
 
-Codex evaluó las doce respuestas de la ficha el 9 de diciembre de 2026 con la rúbrica y la evidencia pública. La sesión que emite estos puntajes también ayudó a construir el banco, por lo que la lectura del juez tiene posible sesgo de autoevaluación. Las dos versiones comparten cinco respuestas, lo que reduce la diversidad de la muestra. El único cambio funcional de texto es F06. El juez asignó 1/5 al borrador con tres reportes inventados y 5/5 a la respuesta corregida. Los dos puntajes de 4/5 reflejan una omisión de contexto en una respuesta exacta.
+Codex evaluó las doce respuestas de la ficha con la rúbrica y la evidencia pública. La misma sesión ayudó a construir el banco, con posible sesgo de autoevaluación. Cinco pares de versiones comparten texto y reducen la diversidad de la muestra. En F06, que sí cambia entre versiones, el juez asignó 1/5 al conteo inventado y 5/5 al resultado corregido. Los dos puntajes de 4/5 corresponden a la omisión de contexto en respuestas exactas.
 
-Para la calibración humana, Diego y Josue completan por separado la misma ficha. Cada uno registra los doce códigos y justifica los puntajes antes de intercambiarlos. Se ingresan en `diego.json` y `josue.json` con el mismo esquema que `juez.json`. La clave vincula las fichas con la versión y el ID del banco. El script reporta qué evaluación falta e imprime los desacuerdos para los pares disponibles. Una kappa con desacuerdo esperado de cero se marca como indefinida.
+## Demostración con datos simulados
+
+Codex elaboró dos fichas sintéticas con criterios de completitud distintos. **Respuesta directa** valora si el texto cubre lo pedido. **Contexto operativo** también considera detalles respaldados que facilitan interpretar el resultado. Estos puntajes ilustran el cálculo y no provienen de participantes ni de evaluaciones independientes.
+
+| Par sobre 12 respuestas | Acuerdo exacto | Diferencia de hasta un punto | κ cuadrática | κ al excluir J02 |
+|---|---:|---:|---:|---:|
+| Juez y respuesta directa | 10/12 (83,3 %) | 12/12 | 0,933 | 0,000 |
+| Juez y contexto operativo | 7/12 (58,3 %) | 12/12 | 0,833 | 0,225 |
+| Respuesta directa y contexto operativo | 5/12 (41,7 %) | 12/12 | 0,779 | 0,000 |
+
+En J03 y J10, el juez pidió mayor contexto para identificar los daños y el perfil directo consideró suficientes los IDs. El perfil operativo también descontó un punto en las prioridades sin zonas, la comparación sin estados y la respuesta vacía que no nombra el filtro. Las tres fichas calificaron con 1/5 el conteo inventado de J02. Al excluirlo, desaparece gran parte de la variación de las notas y cae κ. Los acuerdos de la tabla describen esta colección construida y no permiten evaluar la fiabilidad del juez frente a personas.
 
 ```bash
-python -m evaluacion.evals.juez.concordancia
+python -m evaluacion.evals.juez.concordancia --simulacion
 ```
 
-Estado al preparar el informe: juez 12/12, Diego pendiente, Josue pendiente. Concordancia humana pendiente. Para diagnosticar los desacuerdos, contrastar primero las diferencias en exactitud y luego las omisiones de detalle. En particular, revisar si ambos integrantes distinguen la omisión de niveles del conteo inventado. La compuerta de CI conserva oráculos deterministas.
+Ver las dos fichas y la [salida reproducida](simulacion/resultados.txt). La compuerta de CI conserva oráculos deterministas.
+
+## Calibración con integrantes
+
+Queda pendiente. Para medirla, cada integrante completa por separado la [ficha humana](ficha-humana.md) con la [rúbrica](rubrica.md). Registra los doce códigos y justifica los puntajes antes de intercambiarlos. Los archivos `diego.json` y `josue.json` siguen el esquema de `juez.json` y se comparan ejecutando el comando sin `--simulacion`. La clave vincula los códigos con la versión y el caso original. El programa reporta qué evaluación falta e indica si κ es indefinida por desacuerdo esperado cero.
