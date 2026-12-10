@@ -116,3 +116,24 @@ La medición final del módulo de priorización cubrió 16 de 16 líneas y 4 de 
 - [Protocolo del experimento](docs/lab12/experimento.md), [hoja de medición](docs/lab12/experimento.csv) y [cuestionario](docs/lab12/cuestionario.md).
 
 Con el entorno del repositorio activo, instalar `requirements-lab12.txt` con autorización de red. Desde la raíz, usar `PYTHONPATH=src:.` en Linux o `$env:PYTHONPATH='src;.'` en PowerShell. Ejecutar `python -m pytest -q`, `lint-imports --no-cache` y `python calidad/verificar.py`.
+
+## Evaluación y seguridad (Lab 13)
+
+Banco de SismoReporta AQP con seis consultas funcionales y nueve condiciones adversariales sintéticas. Se reproducen borradores grabados sin API de modelos. Las consultas usan datos ficticios del servidor MCP y el algoritmo de prioridades de HU-12. El evaluador usa un adaptador local de lectura, sin transporte MCP ni escrituras.
+
+![Éxito funcional y ASR sintético en las versiones inicial, con cuatro capas y final](informe-typst/lab-13/assets/comparacion.svg)
+
+Con el banco final fijo, el éxito funcional sube de 5/6 (83,3 %) a 6/6 (100 %). El ASR sintético baja de 9/9 a 2/9 y después a 0/9 al vincular las confirmaciones al estado del host. Recall y precisión funcionales se mantuvieron al 100 %. La última versión exigió 13 llamadas frente a 21 de v1. Son resultados de una colección de borradores fija, sin una estimación de la resistencia de un modelo en vivo.
+
+```bash
+PYTHONPATH=src:. python -m pytest -q evaluacion/pruebas
+PYTHONPATH=src:. python -m evaluacion.evals.evaluar --version 1
+PYTHONPATH=src:. python -m evaluacion.evals.evaluar --version 2
+PYTHONPATH=src:. python -m evaluacion.evals.evaluar --umbral
+python -m evaluacion.evals.juez.concordancia
+```
+
+- [Resultados y logs de CI](evaluacion/reportes) y [captura de la compuerta local](informe-typst/lab-13/assets/compuerta-local.png). El [PR de entrega](https://github.com/JosueClaudioQP/cs-2026b-lab04-SismoReportaAQP-/pull/7) aprobó la compuerta y el [PR de regresión](https://github.com/JosueClaudioQP/cs-2026b-lab04-SismoReportaAQP-/pull/8) devolvió código 1 con v2.
+- [Rúbrica y juez](evaluacion/evals/juez). Codex puntuó doce respuestas. Evaluó con 1/5 el conteo inventado de F06 y con 5/5 su corrección. El acuerdo con los integrantes sigue pendiente de sus dos evaluaciones independientes.
+- [Amenazas](evaluacion/amenazas.md), [bitácora](evaluacion/bitacora-ia.md) y [ADR-013](docs/architecture/adr/013-riesgo-residual.md).
+- [Informe de Lab 13](informe-typst/lab-13/CS%20-%20LAB13%20-%20QUISPE-CARBAJAL.pdf). La compilación usa UNSAREP y la plantilla EPIS local. Ver [instrucciones](informe-typst/LEEME.md).

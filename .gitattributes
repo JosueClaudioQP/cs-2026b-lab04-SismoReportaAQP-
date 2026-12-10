@@ -14,3 +14,6 @@ src/reportes/generador_prompts_lab09.py text eol=lf
 tests/test_lab09_prompts.py text eol=lf
 tools/*lab09.py text eol=lf
 resultados/lab09/** -text
+
+# Conservar el PDF binario de la entrega de Lab 13
+/informe-typst/lab-13/*.pdf binary
